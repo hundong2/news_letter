@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -57,76 +57,6 @@
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-05-29",
       "lastSeen": "2026-06-29"
-    },
-    "https://huggingface.co/papers/2605.30611": {
-      "title": "Crafter: A Multi-Agent Harness for Editable Scientific Figure Generation from Diverse Inputs",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-03",
-      "lastSeen": "2026-06-03"
-    },
-    "https://huggingface.co/papers/2606.02437": {
-      "title": "On the Scaling of PEFT: Towards Million Personal Models of Trillion Parameters",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-03",
-      "lastSeen": "2026-06-03"
-    },
-    "https://huggingface.co/papers/2605.28556": {
-      "title": "A Matter of TASTE: Improving Coverage and Difficulty of Agent Benchmarks",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-03",
-      "lastSeen": "2026-06-03"
-    },
-    "https://huggingface.co/papers/2606.02404": {
-      "title": "K-BrowseComp: A Web Browsing Agent Benchmark Grounded in Korean Contexts",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-03",
-      "lastSeen": "2026-06-03"
-    },
-    "https://huggingface.co/papers/2606.02373": {
-      "title": "Harness-1: Reinforcement Learning for Search Agents with State-Externalizing Harnesses",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-03",
-      "lastSeen": "2026-06-03"
-    },
-    "http://arxiv.org/abs/2606.02580v1": {
-      "title": "Thinking in Blender: Staged Executable Inverse Graphics with Vision-Language Models",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-03",
-      "lastSeen": "2026-06-03"
-    },
-    "http://arxiv.org/abs/2606.02578v1": {
-      "title": "Mitigating Perceptual Judgment Bias in Multimodal LLM-as-a-Judge via Perceptual Perturbation and Reward Modeling",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-03",
-      "lastSeen": "2026-06-03"
-    },
-    "http://arxiv.org/abs/2606.02577v1": {
-      "title": "RoboDream: Compositional World Models for Scalable Robot Data Synthesis",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-03",
-      "lastSeen": "2026-06-03"
-    },
-    "http://arxiv.org/abs/2606.02576v1": {
-      "title": "ProtoAda: Prototype-Guided Adaptive Adapter Expansion and Geometric Consolidation for Multimodal Continual Instruction Tuning",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-03",
-      "lastSeen": "2026-06-03"
-    },
-    "http://arxiv.org/abs/2606.02575v1": {
-      "title": "From Zero to Hero: Training-Free Custom Concept Spawning in World Models",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-03",
-      "lastSeen": "2026-06-03"
     },
     "https://huggingface.co/papers/2606.00683": {
       "title": "OCC-RAG: Optimal Cognitive Core for Faithful Question Answering",
@@ -9024,6 +8954,90 @@
       "sourceName": "Hugging Face Papers",
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-30"
+    },
+    "https://huggingface.co/papers/2611.35081": {
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    "https://huggingface.co/papers/2611.24578": {
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    "https://huggingface.co/papers/2611.36088": {
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    "https://huggingface.co/papers/2611.32172": {
+      "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    "https://huggingface.co/papers/2611.37375": {
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.37956v1": {
+      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.37954v1": {
+      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.37948v1": {
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.37946v1": {
+      "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.37943v1": {
+      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal": {
+      "title": "November 30, 2026 Bringing climate risk into focus with GenFocal Climate & Sustainability &#183; Generative AI",
+      "sourceId": "google_research_blog",
+      "sourceName": "Google Research Blog",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn": {
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "sourceId": "microsoft_research_blog",
+      "sourceName": "Microsoft Research Blog",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
     }
   }
 }
