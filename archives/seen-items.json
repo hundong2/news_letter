@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -14,14 +14,14 @@
       "sourceId": "google_ai_edge",
       "sourceName": "Google AI Edge",
       "firstSeen": "2026-02-03",
-      "lastSeen": "2026-10-30"
+      "lastSeen": "2026-12-02"
     },
     "https://huggingface.co/spaces/opencompass/open_vlm_leaderboard": {
       "title": "Open VLM Leaderboard - a Hugging Face Space by opencompass",
       "sourceId": "open_vlm_leaderboard",
       "sourceName": "Open VLM Leaderboard",
       "firstSeen": "2026-02-03",
-      "lastSeen": "2026-10-30"
+      "lastSeen": "2026-12-02"
     },
     "https://www.microsoft.com/en-us/research/blog/magenticlite-magenticbrain-fara1-5-an-agentic-experience-optimized-for-small-models": {
       "title": "MagenticLite, MagenticBrain, Fara1.5: An agentic experience optimized for small models",
@@ -57,41 +57,6 @@
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-05-29",
       "lastSeen": "2026-06-29"
-    },
-    "https://huggingface.co/papers/2606.00683": {
-      "title": "OCC-RAG: Optimal Cognitive Core for Faithful Question Answering",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-04",
-      "lastSeen": "2026-06-04"
-    },
-    "https://huggingface.co/papers/2605.23895": {
-      "title": "From Activation to Causality: Discovery of Causal Visual Representations in the Human Brain",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-04",
-      "lastSeen": "2026-06-04"
-    },
-    "https://huggingface.co/papers/2606.01249": {
-      "title": "Trust Region On-Policy Distillation",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-04",
-      "lastSeen": "2026-06-04"
-    },
-    "https://huggingface.co/papers/2606.03985": {
-      "title": "Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-04",
-      "lastSeen": "2026-06-04"
-    },
-    "https://huggingface.co/papers/2606.03458": {
-      "title": "KVarN: Variance-Normalized KV-Cache Quantization Mitigates Error Accumulation in Reasoning Tasks",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-04",
-      "lastSeen": "2026-06-04"
     },
     "https://research.google/blog/the-next-chapter-in-flood-resilience-open-sourcing-googles-hydrology-framework": {
       "title": "June 3, 2026 The next chapter in flood resilience: Open sourcing Google’s hydrology framework Climate & Sustainability &#183; Earth AI &#183; Generative AI &#183; Open Source Models & Datasets",
@@ -7504,7 +7469,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-16"
+      "lastSeen": "2026-12-02"
     },
     "https://huggingface.co/papers/2610.39302": {
       "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
@@ -7826,7 +7791,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-02"
     },
     "https://huggingface.co/papers/2611.08449": {
       "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding",
@@ -8057,7 +8022,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-02"
     },
     "https://huggingface.co/papers/2611.14210": {
       "title": "Tree-Ising: Repairing Language Models with Bit-Level Ising Edits",
@@ -8323,7 +8288,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-02"
     },
     "https://huggingface.co/papers/2611.21072": {
       "title": "Sage S2.1 Flash Technical Report",
@@ -8540,7 +8505,7 @@
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-02"
     },
     "https://huggingface.co/papers/2611.21373": {
       "title": "WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection",
@@ -8617,7 +8582,7 @@
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-02"
     },
     "https://huggingface.co/papers/2611.26629": {
       "title": "Posterior Matching Distillation",
@@ -8701,7 +8666,7 @@
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-02"
     },
     "https://huggingface.co/papers/2611.29897": {
       "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
@@ -8848,7 +8813,7 @@
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-02"
     },
     "https://huggingface.co/papers/2611.34849": {
       "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
@@ -9030,14 +8995,49 @@
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
     },
     "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn": {
       "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
+    },
+    "https://huggingface.co/papers/2611.38800": {
+      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02"
+    },
+    "https://huggingface.co/papers/2611.34821": {
+      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02"
+    },
+    "https://huggingface.co/papers/2611.36464": {
+      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02"
+    },
+    "https://huggingface.co/papers/2611.38132": {
+      "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02"
+    },
+    "https://huggingface.co/papers/2611.37452": {
+      "title": "When Does Temporal Grounding Help Video Reasoning?",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02"
     }
   }
 }
