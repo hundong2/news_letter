@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -64,41 +64,6 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-06-04",
       "lastSeen": "2026-06-08"
-    },
-    "https://huggingface.co/papers/2606.05121": {
-      "title": "Audio Interaction Model",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-05",
-      "lastSeen": "2026-06-05"
-    },
-    "https://huggingface.co/papers/2606.02800": {
-      "title": "Cosmos 3: Omnimodal World Models for Physical AI",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-05",
-      "lastSeen": "2026-06-05"
-    },
-    "https://huggingface.co/papers/2606.02060": {
-      "title": "Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-05",
-      "lastSeen": "2026-06-05"
-    },
-    "https://huggingface.co/papers/2606.04923": {
-      "title": "Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-05",
-      "lastSeen": "2026-06-05"
-    },
-    "https://huggingface.co/papers/2606.03890": {
-      "title": "OVO-S-Bench: A Hierarchical Benchmark for Streaming Spatial Intelligence in Multimodal LLMs",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-05",
-      "lastSeen": "2026-06-05"
     },
     "https://research.google/blog/towards-passive-heart-health-monitoring-via-smartphone-camera": {
       "title": "June 4, 2026 Towards passive heart health monitoring via smartphone camera Health & Bioscience &#183; Human-Computer Interaction and Visualization &#183; Machine Intelligence",
@@ -9038,6 +9003,41 @@
       "sourceName": "Hugging Face Papers",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02"
+    },
+    "http://arxiv.org/abs/2612.02457v1": {
+      "title": "MARS: Segment Anything via Correspondence Matching",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
+    "http://arxiv.org/abs/2612.02454v1": {
+      "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
+    "http://arxiv.org/abs/2612.02452v1": {
+      "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
+    "http://arxiv.org/abs/2612.02451v1": {
+      "title": "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
+    "http://arxiv.org/abs/2612.02450v1": {
+      "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
     }
   }
 }
