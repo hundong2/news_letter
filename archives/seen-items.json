@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -9038,6 +9038,34 @@
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03"
+    },
+    "https://huggingface.co/papers/2612.03216": {
+      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
+    "https://huggingface.co/papers/2612.01618": {
+      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
+    "https://huggingface.co/papers/2612.04349": {
+      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": {
+      "title": "December 3, 2026 Introducing MedGemma 2: Our most capable open model for health AI developers Generative AI &#183; Health & Bioscience &#183; Machine Intelligence",
+      "sourceId": "google_research_blog",
+      "sourceName": "Google Research Blog",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
     }
   }
 }
