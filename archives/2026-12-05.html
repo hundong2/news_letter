@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-05 AI 리서치 브리핑</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f1ea;
+      --bg-accent: #e3efe9;
+      --card: #ffffff;
+      --text: #1c232b;
+      --muted: #5e6b78;
+      --accent: #00808f;
+      --accent-2: #ff7a59;
+      --border: #e2dcd5;
+      --shadow: 0 16px 40px rgba(24, 32, 45, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans KR', sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top left, var(--bg-accent), var(--bg)) no-repeat;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+      position: relative;
+    }
+
+    .hero {
+      display: grid;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.2rem, 3vw, 3.4rem);
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .hero-meta span {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .nav-back {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-block {
+      margin-bottom: 42px;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .section-header h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .card-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card-grid.scrollable {
+      max-height: 520px;
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-track {
+      background: rgba(0, 0, 0, 0.04);
+      border-radius: 999px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-thumb {
+      background: rgba(0, 128, 143, 0.35);
+      border-radius: 999px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 20px 20px 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .pill {
+      background: rgba(0, 128, 143, 0.12);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .card-summary {
+      margin: 0;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .card-translation {
+      margin: 0;
+      background: rgba(255, 122, 89, 0.12);
+      color: #7a2c17;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+    }
+
+    .card-translation span {
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    .card-link {
+      margin-top: auto;
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sources {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .sources h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 12px;
+    }
+
+    .sources ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .sources a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 42px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      text-align: center;
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 36px 16px 56px;
+      }
+
+      .hero-meta {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <a class="nav-back" href="../index.html">← 전체 목록</a>
+      <h1>2026-12-05 AI 리서치 브리핑</h1>
+      <p>최신 VLM, sLLM, on-device AI 논문과 연구 블로그를 한눈에 정리합니다. 중복 기사 방지를 위해 URL 기준으로 추적합니다.</p>
+      <div class="hero-meta">
+        <span>총 11건 요약</span>
+        <span>자동 생성</span>
+      </div>
+    </header>
+
+    
+    <section class="section-block">
+      <div class="section-header">
+        <h2>VLM 업데이트</h2>
+        <p>멀티모달 비전-언어 모델의 최신 논문과 리더보드 변화</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.00725" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">본 논문은 멀티모달 대형 언어 모델이 탐색, 사고, 행동을 수행할 수 있도록 하는 PuzzleMixEscape를 다룹니다. 자세한 내용은 원문 링크에서 확인하실 수 있습니다.</p>
+      <p class="card-translation"><span>English</span> This paper presents PuzzleMixEscape, which enables multimodal large language models to explore, think, and act. Detailed information is available at the original link.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.00725" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.06315v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">본 논문은 지구 관측(EO)을 위한 제어 가능한 초고해상도 이미지 생성 프레임워크인 ControlEarth를 소개합니다. 메모리 효율적인 지역 하이브리드 어텐션(MERHA)을 도입하여, 시맨틱 레이아웃과 구조적 조건을 바탕으로 4K EO 이미지를 직접 생성할 수 있습니다.</p>
+      <p class="card-translation"><span>English</span> This paper presents ControlEarth, a framework for direct controllable ultra-high-resolution image generation for Earth observation. By introducing Memory-Efficient Regional Hybrid Attention (MERHA), it enables the direct generation of 4K EO images guided by semantic layouts and structural conditions.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.06315v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>sLLM 트렌드</h2>
+        <p>경량화·효율화를 위한 스몰 LLM 연구</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.06316v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">본 논문은 실시간 자율주행을 위한 컴팩트한 단대단(end-to-end) 자율주행 아키텍처인 LoopDrive를 제안합니다. 연산 단계를 걸쳐 소수의 블록을 재사용하는 선별적 루프(looped) 트랜스포머를 활용하여, 주행 성능을 유지하면서도 모델 크기와 연산 비용을 효과적으로 줄였습니다.</p>
+      <p class="card-translation"><span>English</span> This paper introduces LoopDrive, a compact end-to-end autonomous driving architecture that utilizes selectively looped Transformers. By reusing a small set of blocks across computation steps, it effectively reduces model size and computational cost while maintaining competitive driving performance.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.06316v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>On-Device AI</h2>
+        <p>디바이스 내 추론 및 엣지 최적화 동향</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.06322v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>Agentic Geometric Perception</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">본 논문은 AI 에이전트가 테스트 시점 계산을 활용해 기하학적 지각을 수행하는 &#39;Agentic Geometric Perception&#39; 프레임워크를 제안합니다. 이 방법은 카메라 및 객체 포즈 추정 등 12개 태스크에서 기존 최신 방법들을 큰 폭으로 능가하는 성능을 보여줍니다.</p>
+      <p class="card-translation"><span>English</span> This paper introduces Agentic Geometric Perception, a formulation where an agent uses test-time computation to search over inference procedures for recovering 3D structure and motion. Experiments across 12 tasks demonstrate that this minimal instantiation outperforms existing methods by up to 5.8x in accuracy.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.06322v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.06320v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">이 논문은 몸에 부착한 이벤트 카메라와 관성 측정 장치(IMU)를 결합하여 3D 전신 자세를 추정하는 EvEgoIMU를 제안합니다. 제안된 융합 아키텍처는 고동작 및 심각한 가림 현상이 있는 환경에서 기존 방식들보다 뛰어난 정확도를 기록했습니다.</p>
+      <p class="card-translation"><span>English</span> This paper proposes EvEgoIMU, an egocentric 3D full-body pose estimation method combining a monocular event camera and sparse IMUs. Evaluation on real-world datasets demonstrates that EvEgoIMU significantly reduces MPJPE compared to existing event-only, IMU-only, and baseline capture methods under challenging conditions.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.06320v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>AI 뉴스 &amp; 리서치</h2>
+        <p>기업/연구기관의 주요 발표와 블로그 업데이트</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://huggingface.co/papers/2611.41659" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>Time to Ground: Can GUI Grounding Match Human Efficiency?</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">이 논문은 GUI 그라운딩 모델이 인간의 효율성과 일치할 수 있는지에 대해 다루고 있습니다. 자세한 내용은 원문 링크를 통해 확인할 수 있습니다.</p>
+      <p class="card-translation"><span>English</span> This paper explores whether GUI grounding models can match human efficiency. Further details can be found via the provided link.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2611.41659" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.03907" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>Recurloop Transformer: Superposition Across Depth and Tokens</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">이 논문은 깊이와 토큰 간의 중첩을 다루는 Recurloop Transformer를 소개합니다. 자세한 내용은 원문 링크를 참고하시기 바랍니다.</p>
+      <p class="card-translation"><span>English</span> This paper introduces the Recurloop Transformer, which focuses on superposition across depth and tokens. Further details can be found at the original link.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.03907" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.05086" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">본 논문은 지상에서 하늘까지 실제 도시를 에이전트 기반으로 시뮬레이션하는 Seoul World Model 2를 다룹니다. 자세한 내용은 원문 링크에서 확인할 수 있습니다.</p>
+      <p class="card-translation"><span>English</span> This paper discusses Seoul World Model 2 for the agentic simulation of a real city from ground to sky. More details are available via the original link.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.05086" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.06322" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>Agentic Geometric Perception</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">이 논문은 에이전트 기반 기하학적 지각(Agentic Geometric Perception)에 대한 연구를 다룹니다. 자세한 내용은 원문 링크를 통해 확인 가능합니다.</p>
+      <p class="card-translation"><span>English</span> This paper covers research on agentic geometric perception. Further details can be checked through the original link.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.06322" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.06318v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">본 논문은 디퓨전 트랜스포머(DiT)의 가속을 위한 메모리 효율적 특징 캐싱 프레임워크인 LiteCa를 제안합니다. AdaLN 변조 파라미터의 저계수 구조를 활용하여 캐시 메모리를 90~99% 절감하면서도 생성 품질과 추론 속도를 향상시킵니다.</p>
+      <p class="card-translation"><span>English</span> This paper presents LiteCa, a training-free and memory-efficient feature caching framework designed to accelerate Diffusion Transformers by exploiting the low-rank structure of AdaLN parameters. Experiments show that LiteCa reduces feature-cache memory by 90-99% while improving both inference speed and generation quality.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.06318v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales" data-source="Google Research Blog" data-item-type="news">
+      <header>
+        <h3>December 4, 2026 Commitment tuning: Training reasoning models without annotated rationales General Science &amp;#183; Machine Intelligence &amp;#183; Natural Language Processing</h3>
+        <div class="card-meta">
+          <span class="pill">News</span>
+          <span class="source">Google Research Blog</span>
+        </div>
+      </header>
+      <p class="card-summary">주석이 달린 근거 없이 추론 모델을 훈련하는 &#39;Commitment tuning&#39;에 관한 구글 연구 블로그 소식입니다. 자세한 내용은 원문 링크를 참고하시기 바랍니다.</p>
+      
+      <a class="card-link" href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="sources">
+      <h2>참고한 소스</h2>
+      <ul>
+        <li><a href="https://huggingface.co/papers" target="_blank" rel="noopener noreferrer">Hugging Face Papers</a></li>
+<li><a href="https://export.arxiv.org/api/query?search_query=cat:cs.CV&amp;sortBy=lastUpdatedDate&amp;sortOrder=descending&amp;max_results=10" target="_blank" rel="noopener noreferrer">arXiv cs.CV (recent)</a></li>
+<li><a href="https://paperswithcode.com/" target="_blank" rel="noopener noreferrer">Papers with Code</a></li>
+<li><a href="https://research.google/blog/" target="_blank" rel="noopener noreferrer">Google Research Blog</a></li>
+<li><a href="https://www.microsoft.com/en-us/research/blog/" target="_blank" rel="noopener noreferrer">Microsoft Research Blog</a></li>
+<li><a href="https://www.qualcomm.com/research/artificial-intelligence" target="_blank" rel="noopener noreferrer">Qualcomm AI Research</a></li>
+<li><a href="https://ai.google.dev/edge" target="_blank" rel="noopener noreferrer">Google AI Edge</a></li>
+<li><a href="https://huggingface.co/spaces/opencompass/open_vlm_leaderboard" target="_blank" rel="noopener noreferrer">Open VLM Leaderboard</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <div>요약은 Gemini API를 사용하며, 실제 원문은 "원문 보기" 링크를 확인하세요.</div>
+      <div>중복 방지 기준: URL 기준 + 최근 180일 기록 유지</div>
+    </footer>
+  </div>
+</body>
+</html>

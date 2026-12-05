@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -106,41 +106,6 @@
       "sourceName": "Hugging Face Papers",
       "firstSeen": "2026-06-06",
       "lastSeen": "2026-06-08"
-    },
-    "http://arxiv.org/abs/2606.06485v1": {
-      "title": "PAR3D: A Unified 3D-MLLM with Part-Aware Representation for Scene Understanding",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-06",
-      "lastSeen": "2026-06-07"
-    },
-    "http://arxiv.org/abs/2606.06477v1": {
-      "title": "Complexity-Balanced Diffusion Splitting",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-06",
-      "lastSeen": "2026-06-07"
-    },
-    "http://arxiv.org/abs/2606.06476v1": {
-      "title": "Thinking with Imagination: Agentic Visual Spatial Reasoning with World Simulators",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-06",
-      "lastSeen": "2026-06-07"
-    },
-    "http://arxiv.org/abs/2606.06458v1": {
-      "title": "In-Context Multiple Instance Learning",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-06",
-      "lastSeen": "2026-06-07"
-    },
-    "http://arxiv.org/abs/2506.08809v7": {
-      "title": "Training-Free Inference for High-Resolution Sinogram Completion",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-06",
-      "lastSeen": "2026-06-07"
     },
     "https://research.google/blog/unlocking-dependable-responses-with-gemini-enterprise-agent-platforms-agentic-rag": {
       "title": "June 5, 2026 Unlocking dependable responses with Gemini Enterprise Agent Platform’s Agentic RAG Data Management &#183; Machine Intelligence &#183; Natural Language Processing &#183; Product",
@@ -9066,6 +9031,83 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
+    },
+    "https://huggingface.co/papers/2611.41659": {
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    "https://huggingface.co/papers/2612.00725": {
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    "https://huggingface.co/papers/2612.03907": {
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    "https://huggingface.co/papers/2612.05086": {
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    "https://huggingface.co/papers/2612.06322": {
+      "title": "Agentic Geometric Perception",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06322v1": {
+      "title": "Agentic Geometric Perception",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06320v1": {
+      "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06318v1": {
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06316v1": {
+      "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06315v1": {
+      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": {
+      "title": "December 4, 2026 Commitment tuning: Training reasoning models without annotated rationales General Science &#183; Machine Intelligence &#183; Natural Language Processing",
+      "sourceId": "google_research_blog",
+      "sourceName": "Google Research Blog",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
     }
   }
 }
