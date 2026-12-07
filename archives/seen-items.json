@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -57,76 +57,6 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-06-06",
       "lastSeen": "2026-06-24"
-    },
-    "https://huggingface.co/papers/2606.07502": {
-      "title": "Your UnEmbedding Matrix is Secretly a Feature Lens for Text Embeddings",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-09",
-      "lastSeen": "2026-06-09"
-    },
-    "https://huggingface.co/papers/2606.05563": {
-      "title": "SoCRATES: Towards Reliable Automated Evaluation of Proactive LLM Mediation across Domains and Socio-cognitive Variations",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-09",
-      "lastSeen": "2026-06-09"
-    },
-    "https://huggingface.co/papers/2606.04525": {
-      "title": "GENEB: Why Genomic Models Are Hard to Compare",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-09",
-      "lastSeen": "2026-06-09"
-    },
-    "https://huggingface.co/papers/2606.07229": {
-      "title": "MMAE: A Massive Multitask Audio Editing Benchmark",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-09",
-      "lastSeen": "2026-06-09"
-    },
-    "https://huggingface.co/papers/2606.07326": {
-      "title": "AnchorWorld: Embodied Egocentric World Simulation with View-based Evolution Customization",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-09",
-      "lastSeen": "2026-06-09"
-    },
-    "http://arxiv.org/abs/2604.23435v2": {
-      "title": "Knee-xRAI: An Explainable AI Framework for Automatic Kellgren-Lawrence Grading of Knee Osteoarthritis",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-09",
-      "lastSeen": "2026-06-09"
-    },
-    "http://arxiv.org/abs/2505.13225v2": {
-      "title": "CoSeP: Complementary Separability Pruning via Class-Separability Clustering",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-09",
-      "lastSeen": "2026-06-09"
-    },
-    "http://arxiv.org/abs/2606.08574v1": {
-      "title": "OrderDP: A Theoretically Guaranteed Lossless Dynamic Data Pruning Framework",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-09",
-      "lastSeen": "2026-06-09"
-    },
-    "http://arxiv.org/abs/2606.08572v1": {
-      "title": "OmniCap-IF: Benchmarking and Improving Instruction Following Abilities for Omni-Video Captioning",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-09",
-      "lastSeen": "2026-06-09"
-    },
-    "http://arxiv.org/abs/2605.27852v3": {
-      "title": "ClothTransformer: Unified Latent-Space Transformers for Scalable Cloth Simulation",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-09",
-      "lastSeen": "2026-06-09"
     },
     "https://huggingface.co/papers/2606.07297": {
       "title": "SWE-Explore: Benchmarking How Coding Agents Explore Repositories",
@@ -8127,7 +8057,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-07"
     },
     "https://huggingface.co/papers/2611.21072": {
       "title": "Sage S2.1 Flash Technical Report",
@@ -8939,7 +8869,7 @@
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-07"
     },
     "https://huggingface.co/papers/2611.41659": {
       "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
@@ -8981,42 +8911,42 @@
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-07"
     },
     "http://arxiv.org/abs/2612.06320v1": {
       "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-07"
     },
     "http://arxiv.org/abs/2612.06318v1": {
       "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-07"
     },
     "http://arxiv.org/abs/2612.06316v1": {
       "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-07"
     },
     "http://arxiv.org/abs/2612.06315v1": {
       "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-07"
     },
     "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": {
       "title": "December 4, 2026 Commitment tuning: Training reasoning models without annotated rationales General Science &#183; Machine Intelligence &#183; Natural Language Processing",
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-07"
     }
   }
 }
