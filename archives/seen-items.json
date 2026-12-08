@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -14,14 +14,14 @@
       "sourceId": "google_ai_edge",
       "sourceName": "Google AI Edge",
       "firstSeen": "2026-02-03",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-08"
     },
     "https://huggingface.co/spaces/opencompass/open_vlm_leaderboard": {
       "title": "Open VLM Leaderboard - a Hugging Face Space by opencompass",
       "sourceId": "open_vlm_leaderboard",
       "sourceName": "Open VLM Leaderboard",
       "firstSeen": "2026-02-03",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-08"
     },
     "https://www.microsoft.com/en-us/research/blog/magenticlite-magenticbrain-fara1-5-an-agentic-experience-optimized-for-small-models": {
       "title": "MagenticLite, MagenticBrain, Fara1.5: An agentic experience optimized for small models",
@@ -57,76 +57,6 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-06-06",
       "lastSeen": "2026-06-24"
-    },
-    "https://huggingface.co/papers/2606.07297": {
-      "title": "SWE-Explore: Benchmarking How Coding Agents Explore Repositories",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-10",
-      "lastSeen": "2026-06-10"
-    },
-    "https://huggingface.co/papers/2606.05405": {
-      "title": "Agents' Last Exam",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-10",
-      "lastSeen": "2026-06-10"
-    },
-    "https://huggingface.co/papers/2606.07082": {
-      "title": "On the Geometry of On-Policy Distillation",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-10",
-      "lastSeen": "2026-06-10"
-    },
-    "https://huggingface.co/papers/2606.06087": {
-      "title": "LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-10",
-      "lastSeen": "2026-06-10"
-    },
-    "https://huggingface.co/papers/2606.09828": {
-      "title": "Latent Spatial Memory for Video World Models",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-10",
-      "lastSeen": "2026-06-10"
-    },
-    "http://arxiv.org/abs/2606.10940v1": {
-      "title": "Democratising Camera Trap AI: An Open-Source Model for Detecting UK Mammals",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-10",
-      "lastSeen": "2026-06-10"
-    },
-    "http://arxiv.org/abs/2606.10939v1": {
-      "title": "PENet+: A Lightweight Residual Transformer Framework for Efficient Image Steganalysis",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-10",
-      "lastSeen": "2026-06-10"
-    },
-    "http://arxiv.org/abs/2601.22763v3": {
-      "title": "Is Task-Specific Training Necessary for Anomaly Detection?",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-10",
-      "lastSeen": "2026-06-10"
-    },
-    "http://arxiv.org/abs/2605.26921v2": {
-      "title": "Similarity-based matrix factorization for revealing interpretable dimensions in representational data",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-10",
-      "lastSeen": "2026-06-10"
-    },
-    "http://arxiv.org/abs/2606.09681v2": {
-      "title": "GenEyePose: Patient-Free, Knowledge-Based Saccadic Eye Movement Modeling for Digital Neurophysiologic Biomarker Development",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-10",
-      "lastSeen": "2026-06-10"
     },
     "https://huggingface.co/papers/2606.09967": {
       "title": "ABot-Earth 0.5: Generative 3D Earth Model",
@@ -8057,7 +7987,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-08"
     },
     "https://huggingface.co/papers/2611.21072": {
       "title": "Sage S2.1 Flash Technical Report",
@@ -8771,7 +8701,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-08"
     },
     "https://huggingface.co/papers/2611.38800": {
       "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
@@ -8869,7 +8799,7 @@
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-08"
     },
     "https://huggingface.co/papers/2611.41659": {
       "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
@@ -8946,7 +8876,28 @@
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-08"
+    },
+    "https://huggingface.co/papers/2612.07395": {
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08"
+    },
+    "https://huggingface.co/papers/2612.07890": {
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08"
+    },
+    "https://huggingface.co/papers/2612.07628": {
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08"
     }
   }
 }
