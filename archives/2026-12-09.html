@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-09 AI 리서치 브리핑</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f1ea;
+      --bg-accent: #e3efe9;
+      --card: #ffffff;
+      --text: #1c232b;
+      --muted: #5e6b78;
+      --accent: #00808f;
+      --accent-2: #ff7a59;
+      --border: #e2dcd5;
+      --shadow: 0 16px 40px rgba(24, 32, 45, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans KR', sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top left, var(--bg-accent), var(--bg)) no-repeat;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+      position: relative;
+    }
+
+    .hero {
+      display: grid;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.2rem, 3vw, 3.4rem);
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .hero-meta span {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .nav-back {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-block {
+      margin-bottom: 42px;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .section-header h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .card-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card-grid.scrollable {
+      max-height: 520px;
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-track {
+      background: rgba(0, 0, 0, 0.04);
+      border-radius: 999px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-thumb {
+      background: rgba(0, 128, 143, 0.35);
+      border-radius: 999px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 20px 20px 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .pill {
+      background: rgba(0, 128, 143, 0.12);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .card-summary {
+      margin: 0;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .card-translation {
+      margin: 0;
+      background: rgba(255, 122, 89, 0.12);
+      color: #7a2c17;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+    }
+
+    .card-translation span {
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    .card-link {
+      margin-top: auto;
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sources {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .sources h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 12px;
+    }
+
+    .sources ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .sources a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 42px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      text-align: center;
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 36px 16px 56px;
+      }
+
+      .hero-meta {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <a class="nav-back" href="../index.html">← 전체 목록</a>
+      <h1>2026-12-09 AI 리서치 브리핑</h1>
+      <p>최신 VLM, sLLM, on-device AI 논문과 연구 블로그를 한눈에 정리합니다. 중복 기사 방지를 위해 URL 기준으로 추적합니다.</p>
+      <div class="hero-meta">
+        <span>총 7건 요약</span>
+        <span>자동 생성</span>
+      </div>
+    </header>
+
+    
+    <section class="section-block">
+      <div class="section-header">
+        <h2>VLM 업데이트</h2>
+        <p>멀티모달 비전-언어 모델의 최신 논문과 리더보드 변화</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.05429" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">Vidu S3는 실시간 상호작용, 편집, 코드 기반 게이밍 기능을 제공하는 최신 모델입니다. 시각적 생성 및 처리 능력을 실시간 제어 환경으로 확장합니다.</p>
+      <p class="card-translation"><span>English</span> Vidu S3 is a state-of-the-art model offering real-time interaction, editing, and code-driven gaming capabilities, extending visual generation and processing into interactive environments.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.05429" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.11222" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">현실 세계의 도로 환경을 프로그래밍 가능한 주행 월드로 변환하는 서울 드라이브 모델(Seoul Drive Model)입니다. 자율주행 시뮬레이션 및 비전 기반 환경 이해에 기여합니다.</p>
+      <p class="card-translation"><span>English</span> The Seoul Drive Model transforms real-world streets into programmable driving worlds, contributing to autonomous driving simulation and vision-based environment understanding.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.11222" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.11715v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>LoopViM: Looped Visual Memory Transformer</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">LoopViM은 반복적인 시각적 추론을 지원하는 루프형 비주얼 메모리 트랜스포머입니다. 압축된 작업 메모리를 사용하여 계산 비용을 대폭 줄이면서도 정밀한 예측 성능을 유지합니다.</p>
+      <p class="card-translation"><span>English</span> LoopViM is a looped visual memory transformer supporting iterative visual reasoning. It utilizes compact working memory to significantly reduce computation costs while maintaining fine-grained prediction performance.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.11715v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.11712v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>Code Any Shape: Feedforward 3D Program Generation from a Single Image</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">Code Any Shape는 단일 이미지로부터 피드포워드 방식으로 3D 프로그램을 생성하는 비전 언어 모델입니다. 지오메트리 언어와 대규모 데이터셋을 활용해 고정밀 3D 형태를 효율적으로 생성합니다.</p>
+      <p class="card-translation"><span>English</span> Code Any Shape is a vision-language model that generates 3D programs from a single image in a feedforward manner. It utilizes a geometry language and a large-scale dataset to efficiently produce high-precision 3D shapes.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.11712v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.11710v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">이 논문은 시각적 생성 모델에서 테스트 타임 컴퓨팅(test-time compute)을 확장하기 위한 깊이, 너비, 하이브리드 전략을 체계적으로 평가합니다. 프롬프트 복잡성에 따른 최적의 효율성 트레이드오프를 제시합니다.</p>
+      <p class="card-translation"><span>English</span> This paper systematically evaluates depth, breadth, and hybrid strategies for scaling test-time compute in visual generative models, presenting optimal efficiency tradeoffs based on prompt complexity.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.11710v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>sLLM 트렌드</h2>
+        <p>경량화·효율화를 위한 스몰 LLM 연구</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.11533" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>LoopMax: Aggressive Speculative Decoding for Looped Transformers</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">LoopMax는 루프형 트랜스포머를 위한 공격적인 추측 디코딩(speculative decoding) 기법을 제안합니다. 연산 효율성을 높이고 언어 모델의 추론 속도를 개선합니다.</p>
+      <p class="card-translation"><span>English</span> LoopMax proposes aggressive speculative decoding for looped transformers, enhancing computational efficiency and improving the inference speed of language models.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.11533" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>AI 뉴스 &amp; 리서치</h2>
+        <p>기업/연구기관의 주요 발표와 블로그 업데이트</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo" data-source="Google Research Blog" data-item-type="news">
+      <header>
+        <h3>December 8, 2026 Global models, local rivers: our flood forecasting pilot with the WMO Climate &amp; Sustainability &amp;#183; Earth AI &amp;#183; Machine Intelligence &amp;#183; Open Source Models &amp; Datasets</h3>
+        <div class="card-meta">
+          <span class="pill">News</span>
+          <span class="source">Google Research Blog</span>
+        </div>
+      </header>
+      <p class="card-summary">구글 리서치는 WMO 기후 및 지속가능성 부서와 협력하여 글로벌 AI 모델을 활용한 지역 하천 홍수 예보 파일럿 프로젝트를 공개했습니다. 기상 예측과 머신러닝의 융합을 통해 재해 대응 능력을 향상시키는 데 초점을 맞춥니다.</p>
+      
+      <a class="card-link" href="https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="sources">
+      <h2>참고한 소스</h2>
+      <ul>
+        <li><a href="https://huggingface.co/papers" target="_blank" rel="noopener noreferrer">Hugging Face Papers</a></li>
+<li><a href="https://export.arxiv.org/api/query?search_query=cat:cs.CV&amp;sortBy=lastUpdatedDate&amp;sortOrder=descending&amp;max_results=10" target="_blank" rel="noopener noreferrer">arXiv cs.CV (recent)</a></li>
+<li><a href="https://paperswithcode.com/" target="_blank" rel="noopener noreferrer">Papers with Code</a></li>
+<li><a href="https://research.google/blog/" target="_blank" rel="noopener noreferrer">Google Research Blog</a></li>
+<li><a href="https://www.microsoft.com/en-us/research/blog/" target="_blank" rel="noopener noreferrer">Microsoft Research Blog</a></li>
+<li><a href="https://www.qualcomm.com/research/artificial-intelligence" target="_blank" rel="noopener noreferrer">Qualcomm AI Research</a></li>
+<li><a href="https://ai.google.dev/edge" target="_blank" rel="noopener noreferrer">Google AI Edge</a></li>
+<li><a href="https://huggingface.co/spaces/opencompass/open_vlm_leaderboard" target="_blank" rel="noopener noreferrer">Open VLM Leaderboard</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <div>요약은 Gemini API를 사용하며, 실제 원문은 "원문 보기" 링크를 확인하세요.</div>
+      <div>중복 방지 기준: URL 기준 + 최근 180일 기록 유지</div>
+    </footer>
+  </div>
+</body>
+</html>
