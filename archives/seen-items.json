@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -64,76 +64,6 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-06-11",
       "lastSeen": "2026-06-24"
-    },
-    "https://huggingface.co/papers/2606.12397": {
-      "title": "Redesign Mixture-of-Experts Routers with Manifold Power Iteration",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-12",
-      "lastSeen": "2026-06-12"
-    },
-    "https://huggingface.co/papers/2606.11926": {
-      "title": "Toward Generalist Autonomous Research via Hypothesis-Tree Refinement",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-12",
-      "lastSeen": "2026-06-12"
-    },
-    "https://huggingface.co/papers/2606.12191": {
-      "title": "Agentic Environment Engineering for Large Language Models: A Survey of Environment Modeling, Synthesis, Evaluation, and Application",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-12",
-      "lastSeen": "2026-06-12"
-    },
-    "https://huggingface.co/papers/2606.12344": {
-      "title": "Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-12",
-      "lastSeen": "2026-06-12"
-    },
-    "https://huggingface.co/papers/2606.09076": {
-      "title": "Beyond Scalar Rewards by Internalizing Reasoning into Score Distributions",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-12",
-      "lastSeen": "2026-06-12"
-    },
-    "http://arxiv.org/abs/2606.13496v1": {
-      "title": "Budget-Constrained Step-Level Diffusion Caching",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-12",
-      "lastSeen": "2026-06-12"
-    },
-    "http://arxiv.org/abs/2606.13494v1": {
-      "title": "NavWAM: A Navigation World Action Model for Goal-Conditioned Visual Navigation",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-12",
-      "lastSeen": "2026-06-12"
-    },
-    "http://arxiv.org/abs/2606.13488v1": {
-      "title": "Point-Wise Geometry-Aware Transformer for Partial-to-Full Point Cloud Registration in Computer-Assisted Surgery",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-12",
-      "lastSeen": "2026-06-12"
-    },
-    "http://arxiv.org/abs/2606.13461v1": {
-      "title": "Reinforcement Learning for Neural Model Editing",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-12",
-      "lastSeen": "2026-06-12"
-    },
-    "http://arxiv.org/abs/2604.27277v3": {
-      "title": "BrainDINO: A Brain MRI Foundation Model for Generalizable Clinical Representation Learning",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-12",
-      "lastSeen": "2026-06-12"
     },
     "https://huggingface.co/papers/2606.13681": {
       "title": "EvoArena: Tracking Memory Evolution for Robust LLM Agents in Dynamic Environments",
@@ -8877,6 +8807,41 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-09"
+    },
+    "http://arxiv.org/abs/2612.13697v1": {
+      "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2609.08345v2": {
+      "title": "CoVeR: Coverage-Based Token Pruning for Multi-View 3D Reasoning in VLMs",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.13699v1": {
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.13700v1": {
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.13701v1": {
+      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10"
     }
   }
 }
