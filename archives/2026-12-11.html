@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-11 AI 리서치 브리핑</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f1ea;
+      --bg-accent: #e3efe9;
+      --card: #ffffff;
+      --text: #1c232b;
+      --muted: #5e6b78;
+      --accent: #00808f;
+      --accent-2: #ff7a59;
+      --border: #e2dcd5;
+      --shadow: 0 16px 40px rgba(24, 32, 45, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans KR', sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top left, var(--bg-accent), var(--bg)) no-repeat;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+      position: relative;
+    }
+
+    .hero {
+      display: grid;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.2rem, 3vw, 3.4rem);
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .hero-meta span {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .nav-back {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-block {
+      margin-bottom: 42px;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .section-header h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .card-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card-grid.scrollable {
+      max-height: 520px;
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-track {
+      background: rgba(0, 0, 0, 0.04);
+      border-radius: 999px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-thumb {
+      background: rgba(0, 128, 143, 0.35);
+      border-radius: 999px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 20px 20px 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .pill {
+      background: rgba(0, 128, 143, 0.12);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .card-summary {
+      margin: 0;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .card-translation {
+      margin: 0;
+      background: rgba(255, 122, 89, 0.12);
+      color: #7a2c17;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+    }
+
+    .card-translation span {
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    .card-link {
+      margin-top: auto;
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sources {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .sources h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 12px;
+    }
+
+    .sources ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .sources a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 42px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      text-align: center;
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 36px 16px 56px;
+      }
+
+      .hero-meta {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <a class="nav-back" href="../index.html">← 전체 목록</a>
+      <h1>2026-12-11 AI 리서치 브리핑</h1>
+      <p>최신 VLM, sLLM, on-device AI 논문과 연구 블로그를 한눈에 정리합니다. 중복 기사 방지를 위해 URL 기준으로 추적합니다.</p>
+      <div class="hero-meta">
+        <span>총 5건 요약</span>
+        <span>자동 생성</span>
+      </div>
+    </header>
+
+    
+    <section class="section-block">
+      <div class="section-header">
+        <h2>VLM 업데이트</h2>
+        <p>멀티모달 비전-언어 모델의 최신 논문과 리더보드 변화</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.15490v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>StreamJIT: Duplex inference for Timely Proactive Video Interaction</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">본 논문은 실시간 능동형 비디오 상호작용을 위해 응답 준비와 알림 전달을 분리한 듀플렉스 아키텍처 기반의 StreamJIT을 제안합니다. 시각적 특징을 공유하며 병렬로 지각 및 후보 답변 생성을 수행하여 저지연 응답과 정확한 알림을 가능하게 합니다. 벤치마크 평가에서 기본 모델 대비 대폭 향상된 요청 이행률을 기록했습니다.</p>
+      <p class="card-translation"><span>English</span> This paper proposes StreamJIT, a duplex architecture that decouples answer preparation from notification delivery for timely proactive video interactions. By parallelizing perception and candidate answer generation on shared visual features, it enables low-latency responses and accurate notifications, significantly outperforming baseline models on request fulfillment rates.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.15490v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.15489v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>Learning to Write Contextualized Visual Memories for Personal AI Agents</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">개인용 AI 에이전트가 단일 이미지 설명을 넘어 개인적 맥락과 시간적 연결성을 학습하도록 돕는 pix2mem-agent를 소개합니다. 이 에이전트는 장기적인 사진 기록을 자율적으로 탐색하고 이중 보상 강화 학습을 통해 시각적 메모리를 풍부하게 만듭니다. 실험 결과 다운스트림 질문 답변 점수가 향상되고 토큰 사용량이 감소하는 효과를 보였습니다.</p>
+      <p class="card-translation"><span>English</span> We introduce pix2mem-agent, a memory-writing agent that transforms isolated image captions into contextualized visual memories with personal context and temporal connections. Trained using reinforcement learning with a dual reward, it improves downstream question-answering scores while reducing token usage.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.15489v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.15487v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">본 연구는 사진이나 비디오로부터 실내 공간을 3D 시뮬레이션으로 복원하는 Real2Sim 과정을 개선하기 위해 3D 비전 도구를 에이전트 루프에 통합한 AHa-3D를 제안합니다. 피드백 단계에서는 X-Ray 오버레이와 우선순위 큐를 활용하고, 정제 단계에서는 수치 솔루션을 사용하여 오류를 효과적으로 보정합니다. 이를 통해 기존 방식 대비 Chamfer Distance와 광도 손실을 크게 낮추었습니다.</p>
+      <p class="card-translation"><span>English</span> This paper presents AHa-3D, a harness that integrates 3D vision into the agentic Real2Sim reconstruction loop for better feedback and refinement. By leveraging 3D priorities, X-Ray overlays, and numerical solvers, it significantly reduces Chamfer Distance and photometric loss compared to previous methods.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.15487v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.15486v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">비디오로부터 고해상도 3D 및 4D 복원을 수행할 때 미세한 기하학적 세부 사항을 효율적으로 복구하기 위한 가벼운 어댑터인 CROSSBOW를 소개합니다. 사전 학습된 고정 모델의 중간 인코더 블록에 2D 기초 모델의 특징을 주입하여 비용이 많이 드는 재학습 없이 선명한 고해상도 지오메트리를 도출합니다. 이를 통해 비디오 깊이 및 포인트 맵 정확도가 크게 향상되었습니다.</p>
+      <p class="card-translation"><span>English</span> We introduce CROSSBOW, a lightweight adapter that refines pretrained reconstruction models by injecting 2D foundation features into intermediate encoder blocks for high-resolution 4D reconstruction. Without costly retraining, it improves video depth and point map accuracy to recover sharp geometries.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.15486v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2611.15844v2" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>Open Vision Banana: A Fully Open Recipe for Generative Visual Perception</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">사전 학습된 이미지 생성기를 통합형 다중 작업 지각 시스템으로 변환하는 완전 오픈소스 레시피인 Open Vision Banana(OVB)를 제안합니다. 주요 설계 선택 사항을 분석하고 최적화하여 기존 비공개 모델의 제로샷 성능을 뛰어넘는 결과를 달성했습니다. 또한 테스트 타임 스케일링을 위한 범례 앙상블 기법을 도입하여 추가 재학습 없이 성능을 크게 향상시켰습니다.</p>
+      <p class="card-translation"><span>English</span> We present Open Vision Banana (OVB), a fully open recipe for converting pretrained image generators into unified multi-task perception systems. OVB surpasses previous zero-shot performance on benchmark datasets and introduces a legend ensembling method to further improve mIoU without retraining.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2611.15844v2" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+
+
+
+    <section class="sources">
+      <h2>참고한 소스</h2>
+      <ul>
+        <li><a href="https://huggingface.co/papers" target="_blank" rel="noopener noreferrer">Hugging Face Papers</a></li>
+<li><a href="https://export.arxiv.org/api/query?search_query=cat:cs.CV&amp;sortBy=lastUpdatedDate&amp;sortOrder=descending&amp;max_results=10" target="_blank" rel="noopener noreferrer">arXiv cs.CV (recent)</a></li>
+<li><a href="https://paperswithcode.com/" target="_blank" rel="noopener noreferrer">Papers with Code</a></li>
+<li><a href="https://research.google/blog/" target="_blank" rel="noopener noreferrer">Google Research Blog</a></li>
+<li><a href="https://www.microsoft.com/en-us/research/blog/" target="_blank" rel="noopener noreferrer">Microsoft Research Blog</a></li>
+<li><a href="https://www.qualcomm.com/research/artificial-intelligence" target="_blank" rel="noopener noreferrer">Qualcomm AI Research</a></li>
+<li><a href="https://ai.google.dev/edge" target="_blank" rel="noopener noreferrer">Google AI Edge</a></li>
+<li><a href="https://huggingface.co/spaces/opencompass/open_vlm_leaderboard" target="_blank" rel="noopener noreferrer">Open VLM Leaderboard</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <div>요약은 Gemini API를 사용하며, 실제 원문은 "원문 보기" 링크를 확인하세요.</div>
+      <div>중복 방지 기준: URL 기준 + 최근 180일 기록 유지</div>
+    </footer>
+  </div>
+</body>
+</html>

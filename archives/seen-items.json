@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -92,13 +92,6 @@
       "sourceName": "Hugging Face Papers",
       "firstSeen": "2026-06-13",
       "lastSeen": "2026-06-15"
-    },
-    "https://huggingface.co/papers/2606.12087": {
-      "title": "FORT-Searcher: Synthesizing Shortcut-Resistant Search Tasks for Training Deep Search Agents",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-13",
-      "lastSeen": "2026-06-13"
     },
     "http://arxiv.org/abs/2606.13679v1": {
       "title": "InterleaveThinker: Reinforcing Agentic Interleaved Generation",
@@ -8842,6 +8835,41 @@
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.15490v1": {
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
+    },
+    "http://arxiv.org/abs/2612.15489v1": {
+      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
+    },
+    "http://arxiv.org/abs/2612.15487v1": {
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
+    },
+    "http://arxiv.org/abs/2612.15486v1": {
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
+    },
+    "http://arxiv.org/abs/2611.15844v2": {
+      "title": "Open Vision Banana: A Fully Open Recipe for Generative Visual Perception",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
     }
   }
 }
