@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -92,41 +92,6 @@
       "sourceName": "Hugging Face Papers",
       "firstSeen": "2026-06-13",
       "lastSeen": "2026-06-15"
-    },
-    "http://arxiv.org/abs/2606.13679v1": {
-      "title": "InterleaveThinker: Reinforcing Agentic Interleaved Generation",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-13",
-      "lastSeen": "2026-06-14"
-    },
-    "http://arxiv.org/abs/2606.13677v1": {
-      "title": "Mana: Dexterous Manipulation of Articulated Tools",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-13",
-      "lastSeen": "2026-06-14"
-    },
-    "http://arxiv.org/abs/2606.13676v1": {
-      "title": "Modality Forcing for Scalable Spatial Generation",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-13",
-      "lastSeen": "2026-06-14"
-    },
-    "http://arxiv.org/abs/2606.13674v1": {
-      "title": "RepWAM: World Action Modeling with Representation Visual-Action Tokenizers",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-13",
-      "lastSeen": "2026-06-14"
-    },
-    "http://arxiv.org/abs/2606.13673v1": {
-      "title": "SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-13",
-      "lastSeen": "2026-06-14"
     },
     "https://research.google/blog/research-into-how-ai-can-help-users-understand-skin-conditions": {
       "title": "June 12, 2026 Research into how AI can help users understand skin conditions Health & Bioscience &#183; Human-Computer Interaction and Visualization",
@@ -8870,6 +8835,40 @@
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11"
+    },
+    "http://arxiv.org/abs/2612.17347v1": {
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12"
+    },
+    "http://arxiv.org/abs/2612.17346v1": {
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12"
+    },
+    "http://arxiv.org/abs/2612.17342v1": {
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12"
+    },
+    "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye%20screenings": {
+      "title": "December 11, 2026 10 years: From a landmark paper to one million AI eye screenings Health & Bioscience &#183; Machine Intelligence",
+      "sourceName": "Google Research Blog",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12"
+    },
+    "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026": {
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "sourceId": "microsoft_research_blog",
+      "sourceName": "Microsoft Research Blog",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12"
     }
   }
 }
