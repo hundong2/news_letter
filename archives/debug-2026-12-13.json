@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-13",
+  "model": "gemini-2.5-flash",
+  "forceDate": null,
+  "counts": {
+    "raw": 22,
+    "unique": 8,
+    "enriched": 8,
+    "trimmed": 8,
+    "summarized": 4
+  },
+  "sourceErrors": [],
+  "geminiError": null
+}
