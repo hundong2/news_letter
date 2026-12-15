@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -78,41 +78,6 @@
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-06-13",
       "lastSeen": "2026-06-29"
-    },
-    "https://huggingface.co/papers/2606.14777": {
-      "title": "JoyAI-VL-Interaction: Real-Time Vision-Language Interaction Intelligence",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-17",
-      "lastSeen": "2026-06-17"
-    },
-    "https://huggingface.co/papers/2606.11176": {
-      "title": "Data Journalist Agent: Transforming Data into Verifiable Multimodal Stories",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-17",
-      "lastSeen": "2026-06-17"
-    },
-    "https://huggingface.co/papers/2606.17046": {
-      "title": "Geometric Action Model for Robot Policy Learning",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-17",
-      "lastSeen": "2026-06-17"
-    },
-    "https://huggingface.co/papers/2606.16993": {
-      "title": "DreamX-World 1.0: A General-Purpose Interactive World Model",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-17",
-      "lastSeen": "2026-06-17"
-    },
-    "https://huggingface.co/papers/2606.14066": {
-      "title": "FastContext: Training Efficient Repository Explorer for Coding Agents",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-17",
-      "lastSeen": "2026-06-17"
     },
     "https://research.google/blog/from-pixels-to-planning-earth-ai-for-nature-restoration": {
       "title": "June 16, 2026 From pixels to planning: Earth AI for nature restoration Climate & Sustainability &#183; Earth AI &#183; Machine Intelligence &#183; Open Source Models & Datasets",
@@ -8813,6 +8778,41 @@
       "sourceName": "Hugging Face Papers",
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14"
+    },
+    "http://arxiv.org/abs/2612.19038v1": {
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15"
+    },
+    "http://arxiv.org/abs/2612.19037v1": {
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15"
+    },
+    "http://arxiv.org/abs/2612.19034v1": {
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15"
+    },
+    "http://arxiv.org/abs/2611.33344v2": {
+      "title": "LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15"
+    },
+    "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists": {
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "sourceId": "microsoft_research_blog",
+      "sourceName": "Microsoft Research Blog",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15"
     }
   }
 }
