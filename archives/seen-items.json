@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -85,41 +85,6 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-06-17",
       "lastSeen": "2026-06-29"
-    },
-    "http://arxiv.org/abs/2606.19156v1": {
-      "title": "Hand-4DGS: Feed-Forward 3D Gaussian Splatting for 4D Hand Reconstruction from Egocentric Videos",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-18",
-      "lastSeen": "2026-06-18"
-    },
-    "http://arxiv.org/abs/2602.07544v2": {
-      "title": "MUFASA: A Multi-Layer Framework for Slot Attention",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-18",
-      "lastSeen": "2026-06-18"
-    },
-    "http://arxiv.org/abs/2606.19151v1": {
-      "title": "The Market in the Model: Latent Diffusion as Neural Economy",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-18",
-      "lastSeen": "2026-06-18"
-    },
-    "http://arxiv.org/abs/2603.21583v2": {
-      "title": "HACMatch Semi-Supervised Rotation Regression with Hardness-Aware Curriculum Pseudo Labeling",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-18",
-      "lastSeen": "2026-06-18"
-    },
-    "http://arxiv.org/abs/2504.01527v4": {
-      "title": "Beyond Nearest Neighbor Interpolation in Data Augmentation",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-18",
-      "lastSeen": "2026-06-18"
     },
     "https://huggingface.co/papers/2606.19338": {
       "title": "Beyond the Current Observation: Evaluating Multimodal Large Language Models in Controllable Non-Markov Games",
@@ -8813,6 +8778,48 @@
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15"
+    },
+    "http://arxiv.org/abs/2612.22951v1": {
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16"
+    },
+    "http://arxiv.org/abs/2612.22942v1": {
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16"
+    },
+    "http://arxiv.org/abs/2612.22925v1": {
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16"
+    },
+    "http://arxiv.org/abs/2612.22924v1": {
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16"
+    },
+    "http://arxiv.org/abs/2612.22915v1": {
+      "title": "TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16"
+    },
+    "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs": {
+      "title": "December 15, 2026 Google Research 2026: Asking bold questions, accelerating breakthroughs Algorithms & Theory &#183; Generative AI &#183; Machine Intelligence &#183; Year in Review",
+      "sourceId": "google_research_blog",
+      "sourceName": "Google Research Blog",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16"
     }
   }
 }
