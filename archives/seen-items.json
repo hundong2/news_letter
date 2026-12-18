@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -8827,6 +8827,41 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17"
+    },
+    "https://huggingface.co/papers/2612.25958": {
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18"
+    },
+    "https://huggingface.co/papers/2612.26075": {
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.27231v1": {
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.27228v1": {
+      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.27224v1": {
+      "title": "NanoRelive: Interactive Video Replay in Real Time",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18"
     }
   }
 }
