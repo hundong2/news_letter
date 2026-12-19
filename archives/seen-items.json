@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -8862,6 +8862,27 @@
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.29449v1": {
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.29444v1": {
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    "https://research.google/blog/mathematical-proof-discovery-with-gemini": {
+      "title": "December 18, 2026 Mathematical proof discovery with Gemini Algorithms & Theory &#183; Machine Intelligence",
+      "sourceId": "google_research_blog",
+      "sourceName": "Google Research Blog",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
     }
   }
 }
