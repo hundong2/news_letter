@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -85,76 +85,6 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-06-17",
       "lastSeen": "2026-06-29"
-    },
-    "https://huggingface.co/papers/2606.19195": {
-      "title": "Moebius: 0.2B Lightweight Image Inpainting Framework with 10B-Level Performance",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-20",
-      "lastSeen": "2026-06-22"
-    },
-    "https://huggingface.co/papers/2606.15133": {
-      "title": "DragMesh-2: Physically Plausible Dexterous Hand-Object Interaction with Articulated Objects",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-20",
-      "lastSeen": "2026-06-22"
-    },
-    "https://huggingface.co/papers/2606.19419": {
-      "title": "Playful Agentic Robot Learning",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-20",
-      "lastSeen": "2026-06-22"
-    },
-    "https://huggingface.co/papers/2606.20515": {
-      "title": "S-Agent: Spatial Tool-Use Elicits Reasoning for Spatial Intelligence",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-20",
-      "lastSeen": "2026-06-22"
-    },
-    "https://huggingface.co/papers/2606.20517": {
-      "title": "Multi-LCB: Extending LiveCodeBench to Multiple Programming Languages",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-20",
-      "lastSeen": "2026-06-22"
-    },
-    "http://arxiv.org/abs/2606.20563v1": {
-      "title": "JanusMesh: Fast and Zero-Shot 3D Visual Illusion Generation via Cross-Space Denoising",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-21",
-      "lastSeen": "2026-06-22"
-    },
-    "http://arxiv.org/abs/2606.20561v1": {
-      "title": "TimeProVe: Propose, then Verify for Efficient Long Video Temporal Reasoning in Activities of Daily Living",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-21",
-      "lastSeen": "2026-06-22"
-    },
-    "http://arxiv.org/abs/2606.20559v1": {
-      "title": "UNIEGO: Proxies as Mediators for Unified Egocentric Video Representation Learning",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-21",
-      "lastSeen": "2026-06-22"
-    },
-    "http://arxiv.org/abs/2606.20556v1": {
-      "title": "Thinking in Boxes: 3D Editing in Real Images Made Easy",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-21",
-      "lastSeen": "2026-06-22"
-    },
-    "http://arxiv.org/abs/2606.20547v1": {
-      "title": "The Token Is a Group Element: On Lie-Algebra Attention over Matrix Lie Groups",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-21",
-      "lastSeen": "2026-06-22"
     },
     "https://huggingface.co/papers/2606.19534": {
       "title": "PerceptionDLM: Parallel Region Perception with Multimodal Diffusion Language Models",
@@ -8883,6 +8813,48 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19"
+    },
+    "https://huggingface.co/papers/2612.29160": {
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20"
+    },
+    "http://arxiv.org/abs/2612.29448v1": {
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20"
+    },
+    "http://arxiv.org/abs/2612.29447v1": {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20"
+    },
+    "http://arxiv.org/abs/2612.29445v1": {
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20"
+    },
+    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": {
+      "title": "December 18, 2026 Beyond the bottleneck: Rapid AI prototyping with Model Specializer Health & Bioscience &#183; Machine Intelligence &#183; Natural Language Processing",
+      "sourceId": "google_research_blog",
+      "sourceName": "Google Research Blog",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20"
+    },
+    "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": {
+      "title": "December 18, 2026 Why Europe’s search data sharing mandate puts users’ privacy at risk Machine Intelligence &#183; Security, Privacy and Abuse Prevention",
+      "sourceId": "google_research_blog",
+      "sourceName": "Google Research Blog",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20"
     }
   }
 }
