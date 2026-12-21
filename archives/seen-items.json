@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -85,41 +85,6 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-06-17",
       "lastSeen": "2026-06-29"
-    },
-    "https://huggingface.co/papers/2606.19534": {
-      "title": "PerceptionDLM: Parallel Region Perception with Multimodal Diffusion Language Models",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-23",
-      "lastSeen": "2026-06-23"
-    },
-    "https://huggingface.co/papers/2606.17162": {
-      "title": "MemSlides: A Hierarchical Memory Driven Agent Framework for Personalized Slide Generation with Multi-turn Local Revision",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-23",
-      "lastSeen": "2026-06-23"
-    },
-    "https://huggingface.co/papers/2606.18829": {
-      "title": "GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-23",
-      "lastSeen": "2026-06-23"
-    },
-    "https://huggingface.co/papers/2606.18508": {
-      "title": "MCompassRAG: Topic Metadata as a Semantic Compass for Paragraph-Level Retrieval",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-23",
-      "lastSeen": "2026-06-23"
-    },
-    "https://huggingface.co/papers/2606.16700": {
-      "title": "Multi-Turn Reflective Masking Elicits Reasoning in Mask Diffusion Models",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-23",
-      "lastSeen": "2026-06-23"
     },
     "https://huggingface.co/papers/2606.22388": {
       "title": "PlanBench-XL: Evaluating Long-Horizon Planning of LLM Tool-Use Agents in Large-Scale Tool Ecosystems",
@@ -8197,7 +8162,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-14"
+      "lastSeen": "2026-12-21"
     },
     "https://huggingface.co/papers/2611.38800": {
       "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
@@ -8546,7 +8511,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-14"
+      "lastSeen": "2026-12-21"
     },
     "https://huggingface.co/papers/2612.15631": {
       "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
@@ -8637,7 +8602,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15"
+      "lastSeen": "2026-12-21"
     },
     "http://arxiv.org/abs/2612.22951v1": {
       "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
@@ -8798,21 +8763,21 @@
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2026-12-21"
     },
     "http://arxiv.org/abs/2612.29444v1": {
       "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2026-12-21"
     },
     "https://research.google/blog/mathematical-proof-discovery-with-gemini": {
       "title": "December 18, 2026 Mathematical proof discovery with Gemini Algorithms & Theory &#183; Machine Intelligence",
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2026-12-21"
     },
     "https://huggingface.co/papers/2612.29160": {
       "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
@@ -8826,28 +8791,28 @@
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-20"
+      "lastSeen": "2026-12-21"
     },
     "http://arxiv.org/abs/2612.29447v1": {
       "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-20"
+      "lastSeen": "2026-12-21"
     },
     "http://arxiv.org/abs/2612.29445v1": {
       "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-20"
+      "lastSeen": "2026-12-21"
     },
     "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": {
       "title": "December 18, 2026 Beyond the bottleneck: Rapid AI prototyping with Model Specializer Health & Bioscience &#183; Machine Intelligence &#183; Natural Language Processing",
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-20"
+      "lastSeen": "2026-12-21"
     },
     "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": {
       "title": "December 18, 2026 Why Europe’s search data sharing mandate puts users’ privacy at risk Machine Intelligence &#183; Security, Privacy and Abuse Prevention",
