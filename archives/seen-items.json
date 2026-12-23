@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -50,41 +50,6 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-06-17",
       "lastSeen": "2026-06-29"
-    },
-    "https://huggingface.co/papers/2606.24597": {
-      "title": "Qwen-AgentWorld: Language World Models for General Agents",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-25",
-      "lastSeen": "2026-06-25"
-    },
-    "https://huggingface.co/papers/2606.24530": {
-      "title": "NatureBench: Can Coding Agents Match the Published SOTA of Nature-Family Papers?",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-25",
-      "lastSeen": "2026-06-25"
-    },
-    "https://huggingface.co/papers/2606.19930": {
-      "title": "MobileForge: Annotation-Free Adaptation for Mobile GUI Agents with Hierarchical Feedback-Guided Policy Optimization",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-25",
-      "lastSeen": "2026-06-25"
-    },
-    "https://huggingface.co/papers/2606.19926": {
-      "title": "MemGUI-Agent: An End-to-End Long-Horizon Mobile GUI Agent with Proactive Context Management",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-25",
-      "lastSeen": "2026-06-25"
-    },
-    "https://huggingface.co/papers/2606.24855": {
-      "title": "OpenThoughts-Agent: Data Recipes for Agentic Models",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-25",
-      "lastSeen": "2026-06-25"
     },
     "https://research.google/blog/thinking-to-recall-how-reasoning-unlocks-parametric-knowledge-in-llms": {
       "title": "June 24, 2026 Thinking to recall: How reasoning unlocks parametric knowledge in LLMs Generative AI &#183; Machine Intelligence &#183; Natural Language Processing",
@@ -8785,6 +8750,48 @@
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-22",
       "lastSeen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.35528v1": {
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35525v1": {
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35524v1": {
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35523v1": {
+      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35513v1": {
+      "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23"
+    },
+    "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping": {
+      "title": "December 22, 2026 Embedding-free topic discovery in Google Shopping Machine Intelligence &#183; Natural Language Processing &#183; Responsible AI &#183; Security, Privacy and Abuse Prevention",
+      "sourceId": "google_research_blog",
+      "sourceName": "Google Research Blog",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23"
     }
   }
 }
