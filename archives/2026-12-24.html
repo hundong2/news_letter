@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-24 AI 리서치 브리핑</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f1ea;
+      --bg-accent: #e3efe9;
+      --card: #ffffff;
+      --text: #1c232b;
+      --muted: #5e6b78;
+      --accent: #00808f;
+      --accent-2: #ff7a59;
+      --border: #e2dcd5;
+      --shadow: 0 16px 40px rgba(24, 32, 45, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans KR', sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top left, var(--bg-accent), var(--bg)) no-repeat;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+      position: relative;
+    }
+
+    .hero {
+      display: grid;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.2rem, 3vw, 3.4rem);
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .hero-meta span {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .nav-back {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-block {
+      margin-bottom: 42px;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .section-header h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .card-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card-grid.scrollable {
+      max-height: 520px;
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-track {
+      background: rgba(0, 0, 0, 0.04);
+      border-radius: 999px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-thumb {
+      background: rgba(0, 128, 143, 0.35);
+      border-radius: 999px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 20px 20px 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .pill {
+      background: rgba(0, 128, 143, 0.12);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .card-summary {
+      margin: 0;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .card-translation {
+      margin: 0;
+      background: rgba(255, 122, 89, 0.12);
+      color: #7a2c17;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+    }
+
+    .card-translation span {
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    .card-link {
+      margin-top: auto;
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sources {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .sources h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 12px;
+    }
+
+    .sources ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .sources a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 42px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      text-align: center;
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 36px 16px 56px;
+      }
+
+      .hero-meta {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <a class="nav-back" href="../index.html">← 전체 목록</a>
+      <h1>2026-12-24 AI 리서치 브리핑</h1>
+      <p>최신 VLM, sLLM, on-device AI 논문과 연구 블로그를 한눈에 정리합니다. 중복 기사 방지를 위해 URL 기준으로 추적합니다.</p>
+      <div class="hero-meta">
+        <span>총 7건 요약</span>
+        <span>자동 생성</span>
+      </div>
+    </header>
+
+    
+    <section class="section-block">
+      <div class="section-header">
+        <h2>VLM 업데이트</h2>
+        <p>멀티모달 비전-언어 모델의 최신 논문과 리더보드 변화</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.37754v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">EgoUniVerse는 비디오, 카메라 궤적, 전신 모션을 통합적으로 모델링하는 최초의 일인칭 시점 월드 모델입니다. 카메라와 신체 포즈를 비디오와 유사한 2D 맵으로 표현하여 기존 추정기 및 비디오 생성기보다 뛰어난 재구성 및 시뮬레이션 성능을 보여줍니다.</p>
+      <p class="card-translation"><span>English</span> EgoUniVerse is a unified egocentric world model that jointly models video, camera trajectory, and full-body motion. By representing poses as video-like 2D maps, it outperforms specialized estimators and video generators in reconstruction and simulation.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.37754v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.37755v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>ConvNets Beat Transformers in Parameter-Matched Looped Vision Models</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">본 논문은 반복 적용되는 로컬 필터를 활용하는 Looped ConvNeXt가 파라미터 수가 동일한 비전 트랜스포머(ViT) 성능을 능가함을 입증했습니다. ImageNet-1K 및 다양한 비전 작업에서 적은 연산량으로도 더 높은 정확도를 달성합니다.</p>
+      <p class="card-translation"><span>English</span> This paper demonstrates that Looped ConvNeXt, utilizing repeatedly applied local filters, outperforms parameter-matched Vision Transformers. It achieves higher accuracy with fewer computational costs across ImageNet-1K and various vision tasks.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.37755v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.37752v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>CoWTracker2: Motion-Aware Sparse Point Tracking by Warping</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">CoWTracker2는 피처 워핑 기법을 희소 포인트 트래킹에 적용하여 주변 문맥을 효과적으로 보존합니다. TAP-Vid 및 RoboTAP 등에서 최신 기술을 뛰어넘는 성능을 보여주며 3D 복원 및 동적 벤치마크 작업에도 유용하게 활용됩니다.</p>
+      <p class="card-translation"><span>English</span> CoWTracker2 adapts feature warping to sparse point tracking while effectively preserving local context. It outperforms state-of-the-art methods on TAP-Vid and RoboTAP, and proves beneficial for 3D reconstruction and dynamic benchmarks.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.37752v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>sLLM 트렌드</h2>
+        <p>경량화·효율화를 위한 스몰 LLM 연구</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.37744" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">Nested-MoE는 단 하나의 사전 학습된 혼합 전문가(MoE) 모델로부터 다양한 메모리 예산에 맞춘 중첩된 서브 모델 가족을 생성하는 경량 프레임워크입니다. 멀티모달 MoE 백본에서 기존 프루닝 방식보다 훨씬 높은 정확도와 메모리 효율성을 기록합니다.</p>
+      <p class="card-translation"><span>English</span> Nested-MoE is a lightweight framework that adapts a single pretrained MoE into a nested family of sub-models across different memory budgets. It achieves significantly higher accuracy and memory efficiency compared to baseline pruning methods across multimodal MoE backbones.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.37744" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.35593" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">MiniSkydive는 실시간 컴퓨터 활용 및 상호작용을 위해 오픈소스 풀이중폭(Full-Duplex) 에이전트를 탐색하는 연구입니다. 실시간 반응성과 에이전트의 능동적 작업 수행 능력을 높이는 데 초점을 맞추고 있습니다.</p>
+      <p class="card-translation"><span>English</span> MiniSkydive explores open-source full-duplex agents designed for real-time computer use and interaction. The study focuses on improving real-time responsiveness and active task execution capabilities of agents.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.35593" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>On-Device AI</h2>
+        <p>디바이스 내 추론 및 엣지 최적화 동향</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.36899" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>WorkX: A Privacy-first and Cost-efficient AI Assistant</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">WorkX는 프라이버시를 최우선으로 고려하면서도 비용 효율성을 극대화한 AI 어시스턴트 모델입니다. 사용자의 데이터 보안을 지키면서 온디바이스 환경 등에서 효율적으로 구동될 수 있는 아키텍처를 제안합니다.</p>
+      <p class="card-translation"><span>English</span> WorkX is an AI assistant designed with a primary focus on privacy and cost-efficiency. It proposes an architecture that ensures user data security while running efficiently in on-device environments.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.36899" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>AI 뉴스 &amp; 리서치</h2>
+        <p>기업/연구기관의 주요 발표와 블로그 업데이트</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures" data-source="Google Research Blog" data-item-type="news">
+      <header>
+        <h3>December 23, 2026 Transforming raw NMR spectra into precise molecular structures General Science &amp;#183; Health &amp; Bioscience &amp;#183; Machine Intelligence</h3>
+        <div class="card-meta">
+          <span class="pill">News</span>
+          <span class="source">Google Research Blog</span>
+        </div>
+      </header>
+      <p class="card-summary">구글 연구팀이 원시 NMR 스펙트럼 데이터를 정확한 분자 구조로 변환하는 머신러닝 기반 기술을 공개했습니다. 생명과학 및 기초 과학 연구에서 분자 분석 과정을 크게 가속화할 것으로 기대됩니다.</p>
+      
+      <a class="card-link" href="https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="sources">
+      <h2>참고한 소스</h2>
+      <ul>
+        <li><a href="https://huggingface.co/papers" target="_blank" rel="noopener noreferrer">Hugging Face Papers</a></li>
+<li><a href="https://export.arxiv.org/api/query?search_query=cat:cs.CV&amp;sortBy=lastUpdatedDate&amp;sortOrder=descending&amp;max_results=10" target="_blank" rel="noopener noreferrer">arXiv cs.CV (recent)</a></li>
+<li><a href="https://paperswithcode.com/" target="_blank" rel="noopener noreferrer">Papers with Code</a></li>
+<li><a href="https://research.google/blog/" target="_blank" rel="noopener noreferrer">Google Research Blog</a></li>
+<li><a href="https://www.microsoft.com/en-us/research/blog/" target="_blank" rel="noopener noreferrer">Microsoft Research Blog</a></li>
+<li><a href="https://www.qualcomm.com/research/artificial-intelligence" target="_blank" rel="noopener noreferrer">Qualcomm AI Research</a></li>
+<li><a href="https://ai.google.dev/edge" target="_blank" rel="noopener noreferrer">Google AI Edge</a></li>
+<li><a href="https://huggingface.co/spaces/opencompass/open_vlm_leaderboard" target="_blank" rel="noopener noreferrer">Open VLM Leaderboard</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <div>요약은 Gemini API를 사용하며, 실제 원문은 "원문 보기" 링크를 확인하세요.</div>
+      <div>중복 방지 기준: URL 기준 + 최근 180일 기록 유지</div>
+    </footer>
+  </div>
+</body>
+</html>
