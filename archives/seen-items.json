@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -85,13 +85,6 @@
       "sourceName": "Hugging Face Papers",
       "firstSeen": "2026-06-27",
       "lastSeen": "2026-06-29"
-    },
-    "https://huggingface.co/papers/2606.27313": {
-      "title": "ViQ: Text-Aligned Visual Quantized Representations at Any Resolution",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-27",
-      "lastSeen": "2026-06-27"
     },
     "https://huggingface.co/papers/2606.26790": {
       "title": "OPID: On-Policy Skill Distillation for Agentic Reinforcement Learning",
@@ -8771,6 +8764,41 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.39765v1": {
+      "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2405.07459v4": {
+      "title": "DAPL: Integration of Positive and Negative Descriptions in Text-Based Person Search",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.39740v1": {
+      "title": "ALBUM: Asset Localization By Unified Matching",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.39739v1": {
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.39734v1": {
+      "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25"
     }
   }
 }
