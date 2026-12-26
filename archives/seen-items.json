@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -106,41 +106,6 @@
       "sourceName": "Hugging Face Papers",
       "firstSeen": "2026-06-27",
       "lastSeen": "2026-06-29"
-    },
-    "http://arxiv.org/abs/2606.27377v1": {
-      "title": "DanceOPD: On-Policy Generative Field Distillation",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-27",
-      "lastSeen": "2026-06-28"
-    },
-    "http://arxiv.org/abs/2606.27376v1": {
-      "title": "Ask, Solve, Generate: Self-Evolving Unified Multimodal Understanding and Generation via Self-Consistency Rewards",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-27",
-      "lastSeen": "2026-06-28"
-    },
-    "http://arxiv.org/abs/2606.27374v1": {
-      "title": "World Action Models Enable Continual Imitation Learning with Recurrent Generative Replays",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-27",
-      "lastSeen": "2026-06-28"
-    },
-    "http://arxiv.org/abs/2606.27373v1": {
-      "title": "Paying More Attention to Visual Tokens in Self-Evolving Large Multimodal Models",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-27",
-      "lastSeen": "2026-06-28"
-    },
-    "http://arxiv.org/abs/2606.27372v1": {
-      "title": "DnA: Denoising Attention for Visual Tasks",
-      "sourceId": "arxiv_cv",
-      "sourceName": "arXiv cs.CV (recent)",
-      "firstSeen": "2026-06-27",
-      "lastSeen": "2026-06-28"
     },
     "https://research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction": {
       "title": "June 26, 2026 Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction Machine Intelligence &#183; Mobile Systems &#183; Natural Language Processing",
@@ -8799,6 +8764,41 @@
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-25",
       "lastSeen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.41456v1": {
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
+    },
+    "http://arxiv.org/abs/2612.41453v1": {
+      "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
+    },
+    "http://arxiv.org/abs/2612.41457v1": {
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
+    },
+    "http://arxiv.org/abs/2612.41455v1": {
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
+    },
+    "http://arxiv.org/abs/2612.41454v1": {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
     }
   }
 }
