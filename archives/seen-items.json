@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -22,34 +22,6 @@
       "sourceName": "Open VLM Leaderboard",
       "firstSeen": "2026-02-03",
       "lastSeen": "2026-12-08"
-    },
-    "https://www.microsoft.com/en-us/research/blog/data-formulator-0-7-ai-powered-data-analytics-for-enterprise-data": {
-      "title": "Data Formulator 0.7: AI-powered data analytics for enterprise data",
-      "sourceId": "microsoft_research_blog",
-      "sourceName": "Microsoft Research Blog",
-      "firstSeen": "2026-05-29",
-      "lastSeen": "2026-06-29"
-    },
-    "https://research.google/blog/research-into-how-ai-can-help-users-understand-skin-conditions": {
-      "title": "June 12, 2026 Research into how AI can help users understand skin conditions Health & Bioscience &#183; Human-Computer Interaction and Visualization",
-      "sourceId": "google_research_blog",
-      "sourceName": "Google Research Blog",
-      "firstSeen": "2026-06-13",
-      "lastSeen": "2026-06-29"
-    },
-    "https://www.microsoft.com/en-us/research/blog/ire-identifies-another-lotuslite-specimen": {
-      "title": "Ire identifies another LOTUSLITE specimen",
-      "sourceId": "microsoft_research_blog",
-      "sourceName": "Microsoft Research Blog",
-      "firstSeen": "2026-06-13",
-      "lastSeen": "2026-06-29"
-    },
-    "https://research.google/blog/from-pixels-to-planning-earth-ai-for-nature-restoration": {
-      "title": "June 16, 2026 From pixels to planning: Earth AI for nature restoration Climate & Sustainability &#183; Earth AI &#183; Machine Intelligence &#183; Open Source Models & Datasets",
-      "sourceId": "google_research_blog",
-      "sourceName": "Google Research Blog",
-      "firstSeen": "2026-06-17",
-      "lastSeen": "2026-06-29"
     },
     "https://research.google/blog/thinking-to-recall-how-reasoning-unlocks-parametric-knowledge-in-llms": {
       "title": "June 24, 2026 Thinking to recall: How reasoning unlocks parametric knowledge in LLMs Generative AI &#183; Machine Intelligence &#183; Natural Language Processing",
@@ -79,47 +51,12 @@
       "firstSeen": "2026-06-26",
       "lastSeen": "2026-07-02"
     },
-    "https://huggingface.co/papers/2606.27377": {
-      "title": "DanceOPD: On-Policy Generative Field Distillation",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-27",
-      "lastSeen": "2026-06-29"
-    },
-    "https://huggingface.co/papers/2606.26790": {
-      "title": "OPID: On-Policy Skill Distillation for Agentic Reinforcement Learning",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-27",
-      "lastSeen": "2026-06-29"
-    },
-    "https://huggingface.co/papers/2606.26907": {
-      "title": "Qwen-Image-Agent: Bridging the Context Gap in Real-World Image Generation",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-27",
-      "lastSeen": "2026-06-29"
-    },
-    "https://huggingface.co/papers/2606.26300": {
-      "title": "The Verification Horizon: No Silver Bullet for Coding Agent Rewards",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-27",
-      "lastSeen": "2026-06-29"
-    },
     "https://research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction": {
       "title": "June 26, 2026 Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction Machine Intelligence &#183; Mobile Systems &#183; Natural Language Processing",
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-06-27",
       "lastSeen": "2026-07-13"
-    },
-    "https://huggingface.co/papers/2606.26025": {
-      "title": "In-Context World Modeling for Robotic Control",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-28",
-      "lastSeen": "2026-06-29"
     },
     "https://huggingface.co/papers/2606.28128": {
       "title": "PhysisForcing: Physics Reinforced World Simulator for Robotic Manipulation",
@@ -7945,7 +7882,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-27"
     },
     "https://huggingface.co/papers/2611.38800": {
       "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
@@ -8385,7 +8322,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-27"
     },
     "http://arxiv.org/abs/2612.22951v1": {
       "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
@@ -8560,7 +8497,7 @@
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-27"
     },
     "https://huggingface.co/papers/2612.29160": {
       "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
@@ -8770,35 +8707,35 @@
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26"
+      "lastSeen": "2026-12-27"
     },
     "http://arxiv.org/abs/2612.41453v1": {
       "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26"
+      "lastSeen": "2026-12-27"
     },
     "http://arxiv.org/abs/2612.41457v1": {
       "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26"
+      "lastSeen": "2026-12-27"
     },
     "http://arxiv.org/abs/2612.41455v1": {
       "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26"
+      "lastSeen": "2026-12-27"
     },
     "http://arxiv.org/abs/2612.41454v1": {
       "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26"
+      "lastSeen": "2026-12-27"
     }
   }
 }
