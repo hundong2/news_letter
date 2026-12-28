@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -57,41 +57,6 @@
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-06-27",
       "lastSeen": "2026-07-13"
-    },
-    "https://huggingface.co/papers/2606.28128": {
-      "title": "PhysisForcing: Physics Reinforced World Simulator for Robotic Manipulation",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-30",
-      "lastSeen": "2026-06-30"
-    },
-    "https://huggingface.co/papers/2606.27378": {
-      "title": "Formalizing Latent Thoughts: Four Axioms of Thought Representation in LLMs",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-30",
-      "lastSeen": "2026-06-30"
-    },
-    "https://huggingface.co/papers/2606.28133": {
-      "title": "Translation as a Bridging Action: Transferring Manipulation Skills from Humans to Robots",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-30",
-      "lastSeen": "2026-06-30"
-    },
-    "https://huggingface.co/papers/2606.27608": {
-      "title": "Qwen-Image-2.0-RL Technical Report",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-30",
-      "lastSeen": "2026-06-30"
-    },
-    "https://huggingface.co/papers/2606.28057": {
-      "title": "MultiHashFormer: Hash-based Generative Language Models",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-06-30",
-      "lastSeen": "2026-06-30"
     },
     "https://www.microsoft.com/en-us/research/blog/memora-a-harmonic-memory-representation-balancing-abstraction-and-specificity": {
       "title": "Memora: A Harmonic Memory Representation Balancing Abstraction and Specificity",
@@ -7882,7 +7847,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     "https://huggingface.co/papers/2611.38800": {
       "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
@@ -8231,7 +8196,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-28"
     },
     "https://huggingface.co/papers/2612.15631": {
       "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
@@ -8322,7 +8287,7 @@
       "sourceId": "microsoft_research_blog",
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     "http://arxiv.org/abs/2612.22951v1": {
       "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
@@ -8364,7 +8329,7 @@
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-28"
     },
     "https://huggingface.co/papers/2612.22573": {
       "title": "360°-JEPA: Latent Prediction Is All You Need",
@@ -8497,7 +8462,7 @@
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     "https://huggingface.co/papers/2612.29160": {
       "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
@@ -8707,35 +8672,35 @@
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     "http://arxiv.org/abs/2612.41453v1": {
       "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     "http://arxiv.org/abs/2612.41457v1": {
       "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     "http://arxiv.org/abs/2612.41455v1": {
       "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     "http://arxiv.org/abs/2612.41454v1": {
       "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
       "sourceId": "arxiv_cv",
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     }
   }
 }
