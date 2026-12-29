@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-29 AI 리서치 브리핑</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f1ea;
+      --bg-accent: #e3efe9;
+      --card: #ffffff;
+      --text: #1c232b;
+      --muted: #5e6b78;
+      --accent: #00808f;
+      --accent-2: #ff7a59;
+      --border: #e2dcd5;
+      --shadow: 0 16px 40px rgba(24, 32, 45, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans KR', sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top left, var(--bg-accent), var(--bg)) no-repeat;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+      position: relative;
+    }
+
+    .hero {
+      display: grid;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.2rem, 3vw, 3.4rem);
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .hero-meta span {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .nav-back {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-block {
+      margin-bottom: 42px;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .section-header h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .card-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card-grid.scrollable {
+      max-height: 520px;
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-track {
+      background: rgba(0, 0, 0, 0.04);
+      border-radius: 999px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-thumb {
+      background: rgba(0, 128, 143, 0.35);
+      border-radius: 999px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 20px 20px 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .pill {
+      background: rgba(0, 128, 143, 0.12);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .card-summary {
+      margin: 0;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .card-translation {
+      margin: 0;
+      background: rgba(255, 122, 89, 0.12);
+      color: #7a2c17;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+    }
+
+    .card-translation span {
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    .card-link {
+      margin-top: auto;
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sources {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .sources h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 12px;
+    }
+
+    .sources ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .sources a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 42px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      text-align: center;
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 36px 16px 56px;
+      }
+
+      .hero-meta {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <a class="nav-back" href="../index.html">← 전체 목록</a>
+      <h1>2026-12-29 AI 리서치 브리핑</h1>
+      <p>최신 VLM, sLLM, on-device AI 논문과 연구 블로그를 한눈에 정리합니다. 중복 기사 방지를 위해 URL 기준으로 추적합니다.</p>
+      <div class="hero-meta">
+        <span>총 8건 요약</span>
+        <span>자동 생성</span>
+      </div>
+    </header>
+
+    
+    <section class="section-block">
+      <div class="section-header">
+        <h2>VLM 업데이트</h2>
+        <p>멀티모달 비전-언어 모델의 최신 논문과 리더보드 변화</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.41456" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">실시간 비디오 스트림에서 공간 추론과 3D 재구성을 동시에 수행하는 네이티브 멀티모달 대형 언어 모델(MLLM)인 Uspace를 소개합니다. 별도의 외부 기하학 모듈 없이 비디오 프레임으로부터 직접 깊이와 카메라 포즈를 예측하며 우수한 성능을 보여줍니다.</p>
+      <p class="card-translation"><span>English</span> Introduces Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. It predicts depth and camera poses directly from video frames without an external geometry module, achieving top-tier performance.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.41456" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.41457v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">파운데이션 모델 시대에 시각적 관계 표현인 장면 그래프(Scene Graph)의 역할과 유효성을 재검토하는 서베이 논문입니다. 독립적인 검증, 쿼리, 편집이 필요한 콘텐츠에 대해 명시적 장면 그래프가 여전히 유지할 가치가 있음을 분석합니다.</p>
+      <p class="card-translation"><span>English</span> Surveys scene graphs in the era of foundation models, examining their evolving role in visual relations and world-state abstractions. It concludes that explicit scene graphs remain valuable for tasks requiring independent verification and editing.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.41457v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.41455v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>WorldShop: Training-Free Scene Editing for Interactive World Models</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">상호작용형 월드 모델을 위한 훈련이 필요 없는(Training-free) 장면 편집 프레임워크인 WorldShop을 제안합니다. 모델의 컨텍스트 메모리를 편집 인터페이스로 활용하여 생성된 환경에 대한 지속적인 수정과 객체 조작을 가능하게 합니다.</p>
+      <p class="card-translation"><span>English</span> Proposes WorldShop, a training-free framework for in-rollout world editing in interactive world models. It uses the model&#39;s context memory as an editing interface to achieve persistent modifications during exploration.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.41455v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.41454v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>WAM Beats VLA on Most Tasks in a Controlled Comparison</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">비전-언어-행동 모델(VLA)과 월드 행동 모델(WAM)의 제어된 비교를 통해 WAM이 대부분의 로봇 제어 및 시뮬레이션 태스크에서 우수한 성능을 보임을 입증합니다. 비디오 기반 지도 학습이 로봇 정책의 성공률을 크게 향상시킨다는 점을 확인했습니다.</p>
+      <p class="card-translation"><span>English</span> Compares vision-language-action models (VLAs) and world action models (WAMs) under controlled settings, demonstrating that WAMs outperform VLAs on most tasks due to the benefits of video supervision.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.41454v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.41453v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>StreamFork: Ultra-Fast Parallel Streaming Video Reasoning</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">스트리밍 비디오 비서의 응답 대기 비용을 줄이기 위한 초고속 병렬 스트리밍 비디오 추론 프레임워크인 StreamFork를 소개합니다. 경량 모니터와 공유 인코딩 캐시를 활용하여 응답 시간을 크게 단축하고 효율성을 극대화합니다.</p>
+      <p class="card-translation"><span>English</span> Introduces StreamFork, a dual-system framework for parallel streaming video reasoning that drastically reduces service time and latency using a lightweight monitor and shared encoding cache.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.41453v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>AI 뉴스 &amp; 리서치</h2>
+        <p>기업/연구기관의 주요 발표와 블로그 업데이트</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://research.google/blog/mathematical-proof-discovery-with-gemini" data-source="Google Research Blog" data-item-type="news">
+      <header>
+        <h3>December 18, 2026 Mathematical proof discovery with Gemini Algorithms &amp; Theory &amp;#183; Machine Intelligence</h3>
+        <div class="card-meta">
+          <span class="pill">News</span>
+          <span class="source">Google Research Blog</span>
+        </div>
+      </header>
+      <p class="card-summary">Google Research가 Gemini를 활용한 수학적 증명 발견(Mathematical proof discovery)의 최신 성과를 공개했습니다. 인공지능이 복잡한 수학적 이론과 증명을 탐색하고 유도하는 능력이 한층 더 발전했음을 보여줍니다.</p>
+      
+      <a class="card-link" href="https://research.google/blog/mathematical-proof-discovery-with-gemini" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists" data-source="Microsoft Research Blog" data-item-type="news">
+      <header>
+        <h3>Small model edits can remove AI refusal behavior, but a training-based defense persists</h3>
+        <div class="card-meta">
+          <span class="pill">News</span>
+          <span class="source">Microsoft Research Blog</span>
+        </div>
+      </header>
+      <p class="card-summary">마이크로소프트 연구소에서 소규모 모델 편집을 통해 AI의 거부(refusal) 행동을 제거할 수 있는지에 대한 연구 결과를 공유했습니다. 훈련 기반 방어 메커니즘이 모델 안전성과 정렬에 미치는 영향과 한계를 분석합니다.</p>
+      
+      <a class="card-link" href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn" data-source="Microsoft Research Blog" data-item-type="news">
+      <header>
+        <h3>Forgotten, or just hidden? Stress testing how AI models unlearn</h3>
+        <div class="card-meta">
+          <span class="pill">News</span>
+          <span class="source">Microsoft Research Blog</span>
+        </div>
+      </header>
+      <p class="card-summary">AI 모델이 특정 데이터를 실제로 망각(unlearning)했는지 아니면 단순히 숨긴 것인지 스트레스 테스트를 통해 검증합니다. 머신러닝 모델의 안전한 망각 기술 평가와 관련된 중요한 시사점을 제공합니다.</p>
+      
+      <a class="card-link" href="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="sources">
+      <h2>참고한 소스</h2>
+      <ul>
+        <li><a href="https://huggingface.co/papers" target="_blank" rel="noopener noreferrer">Hugging Face Papers</a></li>
+<li><a href="https://export.arxiv.org/api/query?search_query=cat:cs.CV&amp;sortBy=lastUpdatedDate&amp;sortOrder=descending&amp;max_results=10" target="_blank" rel="noopener noreferrer">arXiv cs.CV (recent)</a></li>
+<li><a href="https://paperswithcode.com/" target="_blank" rel="noopener noreferrer">Papers with Code</a></li>
+<li><a href="https://research.google/blog/" target="_blank" rel="noopener noreferrer">Google Research Blog</a></li>
+<li><a href="https://www.microsoft.com/en-us/research/blog/" target="_blank" rel="noopener noreferrer">Microsoft Research Blog</a></li>
+<li><a href="https://www.qualcomm.com/research/artificial-intelligence" target="_blank" rel="noopener noreferrer">Qualcomm AI Research</a></li>
+<li><a href="https://ai.google.dev/edge" target="_blank" rel="noopener noreferrer">Google AI Edge</a></li>
+<li><a href="https://huggingface.co/spaces/opencompass/open_vlm_leaderboard" target="_blank" rel="noopener noreferrer">Open VLM Leaderboard</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <div>요약은 Gemini API를 사용하며, 실제 원문은 "원문 보기" 링크를 확인하세요.</div>
+      <div>중복 방지 기준: URL 기준 + 최근 180일 기록 유지</div>
+    </footer>
+  </div>
+</body>
+</html>
