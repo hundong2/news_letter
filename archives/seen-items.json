@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -30,26 +30,12 @@
       "firstSeen": "2026-06-25",
       "lastSeen": "2026-07-07"
     },
-    "https://www.microsoft.com/en-us/research/blog/talos-scaling-rare-disease-diagnosis-with-automated-iterative-genomic-reanalysis": {
-      "title": "Talos: Scaling rare disease diagnosis with automated, iterative genomic reanalysis",
-      "sourceId": "microsoft_research_blog",
-      "sourceName": "Microsoft Research Blog",
-      "firstSeen": "2026-06-25",
-      "lastSeen": "2026-07-02"
-    },
     "https://research.google/blog/optimizing-cloud-economics-with-linear-elastic-caching": {
       "title": "June 25, 2026 Optimizing cloud economics with linear elastic caching Algorithms & Theory &#183; Data Management",
       "sourceId": "google_research_blog",
       "sourceName": "Google Research Blog",
       "firstSeen": "2026-06-26",
       "lastSeen": "2026-07-07"
-    },
-    "https://www.microsoft.com/en-us/research/blog/understanding-the-brain-with-ai-driven-explanations-and-experiments": {
-      "title": "Understanding the brain with AI-driven explanations and experiments",
-      "sourceId": "microsoft_research_blog",
-      "sourceName": "Microsoft Research Blog",
-      "firstSeen": "2026-06-26",
-      "lastSeen": "2026-07-02"
     },
     "https://research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction": {
       "title": "June 26, 2026 Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction Machine Intelligence &#183; Mobile Systems &#183; Natural Language Processing",
@@ -85,41 +71,6 @@
       "sourceName": "Microsoft Research Blog",
       "firstSeen": "2026-07-01",
       "lastSeen": "2026-07-07"
-    },
-    "https://huggingface.co/papers/2606.30534": {
-      "title": "Orca: The World is in Your Mind",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-07-02",
-      "lastSeen": "2026-07-02"
-    },
-    "https://huggingface.co/papers/2606.28436": {
-      "title": "Dockerless: Environment-Free Program Verifier for Coding Agents",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-07-02",
-      "lastSeen": "2026-07-02"
-    },
-    "https://huggingface.co/papers/2606.30626": {
-      "title": "DOPD: Dual On-policy Distillation",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-07-02",
-      "lastSeen": "2026-07-02"
-    },
-    "https://huggingface.co/papers/2606.31315": {
-      "title": "BlockPilot: Instance-Adaptive Policy Learning for Diffusion-based Speculative Decoding",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-07-02",
-      "lastSeen": "2026-07-02"
-    },
-    "https://huggingface.co/papers/2606.19297": {
-      "title": "Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models",
-      "sourceId": "hf_papers",
-      "sourceName": "Hugging Face Papers",
-      "firstSeen": "2026-07-02",
-      "lastSeen": "2026-07-02"
     },
     "https://huggingface.co/papers/2606.28322": {
       "title": "PerceptionRubrics: Calibrating Multimodal Evaluation to Human Perception",
@@ -8638,6 +8589,41 @@
       "sourceName": "Hugging Face Papers",
       "firstSeen": "2026-12-29",
       "lastSeen": "2026-12-29"
+    },
+    "https://huggingface.co/papers/2612.44721": {
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30"
+    },
+    "http://arxiv.org/abs/2612.45392v1": {
+      "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30"
+    },
+    "http://arxiv.org/abs/2612.45387v1": {
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30"
+    },
+    "http://arxiv.org/abs/2612.45388v1": {
+      "title": "Beyond Invariance: Learning Typed Multiview Representations",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30"
+    },
+    "http://arxiv.org/abs/2612.45386v1": {
+      "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30"
     }
   }
 }
