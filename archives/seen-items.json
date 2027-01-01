@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -8575,6 +8575,41 @@
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2026-12-31",
       "lastSeen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.49157v1": {
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01"
+    },
+    "http://arxiv.org/abs/2612.49149v1": {
+      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01"
+    },
+    "http://arxiv.org/abs/2612.49141v1": {
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01"
+    },
+    "http://arxiv.org/abs/2612.49134v1": {
+      "title": "Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01"
+    },
+    "http://arxiv.org/abs/2612.49116v1": {
+      "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01"
     }
   }
 }
