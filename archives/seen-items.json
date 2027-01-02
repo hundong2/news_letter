@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "items": {
     "https://www.microsoft.com/en-us/research/blog": {
       "title": "Microsoft Research blog",
@@ -8610,6 +8610,69 @@
       "sourceName": "arXiv cs.CV (recent)",
       "firstSeen": "2027-01-01",
       "lastSeen": "2027-01-01"
+    },
+    "http://arxiv.org/abs/2612.51199v1": {
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02"
+    },
+    "http://arxiv.org/abs/2612.51197v1": {
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02"
+    },
+    "http://arxiv.org/abs/2612.51179v1": {
+      "title": "Clio: Long Video Generation with Memory Caching",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02"
+    },
+    "http://arxiv.org/abs/2612.51139v1": {
+      "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+      "sourceId": "arxiv_cv",
+      "sourceName": "arXiv cs.CV (recent)",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02"
+    },
+    "https://huggingface.co/papers/2612.51192": {
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02"
+    },
+    "https://huggingface.co/papers/2612.39189": {
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02"
+    },
+    "https://huggingface.co/papers/2612.44359": {
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02"
+    },
+    "https://huggingface.co/papers/2612.49973": {
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02"
+    },
+    "https://huggingface.co/papers/2612.47935": {
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "sourceId": "hf_papers",
+      "sourceName": "Hugging Face Papers",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02"
     }
   }
 }

@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2027-01-02 AI 리서치 브리핑</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f1ea;
+      --bg-accent: #e3efe9;
+      --card: #ffffff;
+      --text: #1c232b;
+      --muted: #5e6b78;
+      --accent: #00808f;
+      --accent-2: #ff7a59;
+      --border: #e2dcd5;
+      --shadow: 0 16px 40px rgba(24, 32, 45, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans KR', sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top left, var(--bg-accent), var(--bg)) no-repeat;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+      position: relative;
+    }
+
+    .hero {
+      display: grid;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.2rem, 3vw, 3.4rem);
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .hero-meta span {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .nav-back {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-block {
+      margin-bottom: 42px;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .section-header h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .card-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card-grid.scrollable {
+      max-height: 520px;
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-track {
+      background: rgba(0, 0, 0, 0.04);
+      border-radius: 999px;
+    }
+
+    .card-grid.scrollable::-webkit-scrollbar-thumb {
+      background: rgba(0, 128, 143, 0.35);
+      border-radius: 999px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 20px 20px 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .pill {
+      background: rgba(0, 128, 143, 0.12);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .card-summary {
+      margin: 0;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .card-translation {
+      margin: 0;
+      background: rgba(255, 122, 89, 0.12);
+      color: #7a2c17;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+    }
+
+    .card-translation span {
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    .card-link {
+      margin-top: auto;
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sources {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .sources h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      margin: 0 0 12px;
+    }
+
+    .sources ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .sources a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 42px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      text-align: center;
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 36px 16px 56px;
+      }
+
+      .hero-meta {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <a class="nav-back" href="../index.html">← 전체 목록</a>
+      <h1>2027-01-02 AI 리서치 브리핑</h1>
+      <p>최신 VLM, sLLM, on-device AI 논문과 연구 블로그를 한눈에 정리합니다. 중복 기사 방지를 위해 URL 기준으로 추적합니다.</p>
+      <div class="hero-meta">
+        <span>총 9건 요약</span>
+        <span>자동 생성</span>
+      </div>
+    </header>
+
+    
+    <section class="section-block">
+      <div class="section-header">
+        <h2>VLM 업데이트</h2>
+        <p>멀티모달 비전-언어 모델의 최신 논문과 리더보드 변화</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.51199v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">단일 RGB 비디오로부터 시뮬레이션에 즉시 활용할 수 있는 고품질의 실내 디지털 트윈을 복원하는 프레임워크인 FIRST를 제안합니다. 관측된 표면을 보존하면서 보이지 않는 영역을 주변 환경과 일관되게 완성하여 물리적으로 안정한 3D 메쉬 및 가우스 스플랫을 구축합니다.</p>
+      <p class="card-translation"><span>English</span> We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video by preserving observed surfaces and consistently completing unseen regions.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.51199v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.51197v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">통합된 3D 가우스 씬을 메모리로 사용하여 비디오 생성 과정에서 일관성을 유지하는 비디오 월드 모델 WorldRW를 소개합니다. 피드포워드 씬 업데이터와 폐루프 방식으로 훈련된 제네레이터를 통해 장거리 월드 생성 시 일관성과 사실감을 크게 향상시킵니다.</p>
+      <p class="card-translation"><span>English</span> We present WorldRW, a video world model that uses one consolidated 3D Gaussian scene as its memory and learns to read and write it throughout generation for consistent long-range world generation.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.51197v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.51179v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>Clio: Long Video Generation with Memory Caching</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">메모리 캐싱 메커니즘을 통해 장문 비디오 생성의 시각적 충실도와 시간적 일관성을 효율적으로 유지하는 스케일러블 프레임워크 Clio를 제안합니다. 과거 토큰 전체에 어텐션을 수행하는 대신 세그먼트 경계에서 캐시된 표현을 검색하여 먼 장면 사이의 일관성을 보장합니다.</p>
+      <p class="card-translation"><span>English</span> We present Clio, a scalable framework for long video generation that enhances neural memories with a caching mechanism to efficiently reuse long-range information without attending to all past tokens.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.51179v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="http://arxiv.org/abs/2612.51139v1" data-source="arXiv cs.CV (recent)" data-item-type="paper">
+      <header>
+        <h3>LEGO SAM: Segment Any LEGO Model through Chain of Disassembly</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">arXiv cs.CV (recent)</span>
+        </div>
+      </header>
+      <p class="card-summary">멀티모달 대형 언어 모델(MLLM)과 3D segmentation 모델의 사전 학습을 결합하여 레고 모델을 의미론적 부품으로 분할하는 최초의 3D segmentation 프레임워크 LEGO SAM을 소개합니다. 체인 분해(CoD) 방식을 활용하여 다중 뷰 일관성 기반의 정확한 부품 분할과 효율적인 데이터 생성을 수행합니다.</p>
+      <p class="card-translation"><span>English</span> This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts by jointly leveraging visual evidence from a 2D MLLM and structural priors from 3D segmentation models.</p>
+      <a class="card-link" href="http://arxiv.org/abs/2612.51139v1" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.51192" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">비디오 전용 학습 방식을 통해 스스로 개선되는 통합 월드-액션 모델인 DreamOne을 제안합니다. 시각적 환경 예측과 에이전트 행동 능력을 동시에 향상시키는 새로운 학습 패러다임을 제시합니다.</p>
+      <p class="card-translation"><span>English</span> DreamOne introduces video-only dreaming to enable self-improving unified world-action models, advancing visual environment prediction and agent capabilities.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.51192" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.39189" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>MetaEnv: Learning to Build an Agent-Native World</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">에이전트 중심의 월드를 구축하는 방법을 학습하는 MetaEnv 논문입니다. AI 에이전트가 더 효과적으로 상호작용할 수 있는 환경 생성 및 적응 능력을 다룹니다.</p>
+      <p class="card-translation"><span>English</span> MetaEnv presents a methodology for learning to build an agent-native world, enhancing environment generation and adaptation for AI agents.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.39189" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>sLLM 트렌드</h2>
+        <p>경량화·효율화를 위한 스몰 LLM 연구</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.44359" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">블랙박스 상호작용만을 통해 코딩 에이전트가 라이브 애플리케이션을 처음부터 재구축할 수 있는지를 평가하는 벤치마크 webProgramBench를 소개합니다. 에이전트의 실시간 문제 해결 및 코딩 능력을 엄격하게 테스트합니다.</p>
+      <p class="card-translation"><span>English</span> webProgramBench evaluates whether coding agents can reconstruct live applications from scratch via black-box interaction, testing advanced agentic coding capabilities.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.44359" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.49973" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">대형 언어 모델의 실험적 추론 능력을 검증 목표 단계를 넘어 통제된 제거 실험(Ablation) 설계 수준까지 발전시키는 방법을 다룹니다. 모델의 체계적인 가설 검증 및 연구 추론 역량을 강화하는 데 초점을 맞춥니다.</p>
+      <p class="card-translation"><span>English</span> ABForge advances experimental reasoning in LLMs from simple verification targets to controlled ablation design, enhancing systematic hypothesis testing and scientific reasoning.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.49973" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>On-Device AI</h2>
+        <p>디바이스 내 추론 및 엣지 최적화 동향</p>
+      </div>
+      <div class="card-grid scrollable">
+        
+    <article class="card" data-item-url="https://huggingface.co/papers/2612.47935" data-source="Hugging Face Papers" data-item-type="paper">
+      <header>
+        <h3>Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies</h3>
+        <div class="card-meta">
+          <span class="pill">Paper</span>
+          <span class="source">Hugging Face Papers</span>
+        </div>
+      </header>
+      <p class="card-summary">공진화된 래퍼와 정책 혼합(Mixture-of-Policies)을 활용하여 빠르고 비용 효율적으로 작동하는 로봇 제어 에이전트 Reflex-RUA를 제안합니다. 효율적인 온디바이스 및 실시간 로보틱스 응용에 적합한 성능을 보여줍니다.</p>
+      <p class="card-translation"><span>English</span> Reflex-RUA presents fast and cost-effective robot use agents powered by co-evolved wrappers and mixture-of-policies, optimized for practical robotic applications.</p>
+      <a class="card-link" href="https://huggingface.co/papers/2612.47935" target="_blank" rel="noopener noreferrer">원문 보기</a>
+    </article>
+  
+      </div>
+    </section>
+  
+
+
+    <section class="sources">
+      <h2>참고한 소스</h2>
+      <ul>
+        <li><a href="https://huggingface.co/papers" target="_blank" rel="noopener noreferrer">Hugging Face Papers</a></li>
+<li><a href="https://export.arxiv.org/api/query?search_query=cat:cs.CV&amp;sortBy=lastUpdatedDate&amp;sortOrder=descending&amp;max_results=10" target="_blank" rel="noopener noreferrer">arXiv cs.CV (recent)</a></li>
+<li><a href="https://paperswithcode.com/" target="_blank" rel="noopener noreferrer">Papers with Code</a></li>
+<li><a href="https://research.google/blog/" target="_blank" rel="noopener noreferrer">Google Research Blog</a></li>
+<li><a href="https://www.microsoft.com/en-us/research/blog/" target="_blank" rel="noopener noreferrer">Microsoft Research Blog</a></li>
+<li><a href="https://www.qualcomm.com/research/artificial-intelligence" target="_blank" rel="noopener noreferrer">Qualcomm AI Research</a></li>
+<li><a href="https://ai.google.dev/edge" target="_blank" rel="noopener noreferrer">Google AI Edge</a></li>
+<li><a href="https://huggingface.co/spaces/opencompass/open_vlm_leaderboard" target="_blank" rel="noopener noreferrer">Open VLM Leaderboard</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <div>요약은 Gemini API를 사용하며, 실제 원문은 "원문 보기" 링크를 확인하세요.</div>
+      <div>중복 방지 기준: URL 기준 + 최근 180일 기록 유지</div>
+    </footer>
+  </div>
+</body>
+</html>
